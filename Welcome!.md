@@ -1,6 +1,7 @@
 # Producing-Games24 (Placeholder Name)
 
-Welcome to the Producing-Games24 page! Aiming to provide general information about the project.
+Welcome to the Producing-Games24 page! 
+Aiming to provide general information about the project. The main source of documentation for developers working on the Producing-Games24 project.
 
 # Project Synopsis
 
