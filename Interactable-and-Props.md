@@ -1,0 +1,1 @@
+Hi all. This page will be dedicated to everything that can be interacted with the character, whether that being objects that are stuck in place such as a door, or, an item you can pick up such as a kay. Everything will be sectioned out so everyone can see what is needed, everything will be on the mega sheet for people to tick off when the artists have made the assets.
