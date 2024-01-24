@@ -1,7 +1,7 @@
 # Character Design
 ***
 ## Backstory (V.Rough, for ND to rework)
-The character is a nun that has been hired by a  to look after some demon touched patients.
+The character is a nun that has been hired by a religious agency (catholic Church) to look after some demon touched patients.
 
 ***
 ## Mechanics
