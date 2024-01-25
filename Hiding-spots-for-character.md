@@ -1,0 +1,3 @@
+Suitable hiding spots for the game would be closets, cabinets, under beds, possibly desks and hidden corners should be good places to hide when playing
+
+These hiding sports should be scarce and should prove valuable and not too out of reach for the players but also give a feeling for the player that when the demon IS on the hunt a chase is possible to allow the player to go and find a hiding spot nearby to conceal the player from the demon, however, these spots shouldn’t give any benefits and do nothing when the player enters the spot.
