@@ -6,8 +6,7 @@ https://drive.google.com/file/d/1cKsTlI3tXDAGpl-wFmTxy9j70ZdOTAEn/view?usp=shari
 
 **Rules and guidelines**
 
-**Typography **
-
+**Typography**
 Fonts-- text sizes
 
 Medical record fonts examples/ potential fonts 
