@@ -24,4 +24,7 @@ Any and all narrative research
 * He is opposed by St. Peter (The 1st of the 12 Apostles)
 * Encourages humans to participate in heresy and secrecy.
 
+Rough concept for artists to use as a reference (Made by Ari):
+![Leviathan Concept](https://github.com/Afronomical/Producing-Games-24/assets/124400687/93a7ca49-1160-4e15-93c2-3c43710d4032)
+
 ***
