@@ -38,7 +38,7 @@ Departments
 
 * GD – Zac Trem – Kester D – Josh M
 * ND – Zach Howe – Eleanor – Kiron – Alex F - Ari
-* LD – Luca Freg – Adam – Ben H 
+* LD – Luca Freg – Adam – Ben H - Caleb
 * GenD – Sam Nuttall – Torje 
 
 
