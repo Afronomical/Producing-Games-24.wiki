@@ -22,18 +22,24 @@ Crouch- Shift/ L3
 Sprint- Ctrl/ R3
 - Makes you move faster, but you make much more noise, and the sprint time is low. (Plus, this could upset patients that see or hear you, leading to more volatile behaviour?)
 
+Jump- Space/ Y Button
+- Not certain it is needed? Very low priority for now.
+
 
 Inventory system
 A toggle bar of several slots the player can toggle through to pick up and use. These objects can be interacted with by toggling over to the desired item before interacting with the left click/interact button
 
-Interact With World: F key / A button
+Interact With World: E key / A button
 
-Flashlight- toggle on and off  E Key/ X button
+Flashlight- toggle on and off  F Key/ X button
 
 Interacting with the world includes:
 * Pick up objects
-* Open Door
+* Open Doors
 * Peek through windows
+* Interact with computers in the office
+* Interact with nurse sim elements (cardiograms and the like)
+
 
 
 ### NOTE:
