@@ -26,20 +26,20 @@ Name Generator?
 
 Feature Team
 
-Character/sim mechanics team – Kester D 
-Interactable Team – Sam N - Josh M
-NPC Team – Zach H - Eleanor
-Puzzle Team – Torje – Kiron 
-Horror Team – Alex F - Ari
-UI Team – Zach Tr – Josh M
-Set team – Luca Freg – Ben H – Adam
+* Character/sim mechanics team – Kester D 
+* Interactable Team – Sam N - Josh M
+* NPC Team – Zach H - Eleanor
+* Puzzle Team – Torje – Kiron 
+* Horror Team – Alex F - Ari
+* UI Team – Zach Tr – Josh M
+* Set team – Luca Freg – Ben H – Adam
 
 Departments
 
-GD – Zac Trem – Kester D – Josh M
-ND – Zach Howe – Eleanor – Kiron – Alex F - Ari
-LD – Luca Freg – Adam – Ben H 
-GenD – Sam Nuttall – Torje 
+* GD – Zac Trem – Kester D – Josh M
+* ND – Zach Howe – Eleanor – Kiron – Alex F - Ari
+* LD – Luca Freg – Adam – Ben H 
+* GenD – Sam Nuttall – Torje 
 
 
 
