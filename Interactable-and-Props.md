@@ -17,21 +17,24 @@ Here is some general information on the demons and what sort of equipment would 
 Beelzebub, Mammon, and Leviathan
 
 Exorcisms are ritualistic practices performed in various religious traditions to expel or drive away evil spirits, demons, or malevolent entities. The specific methods and prayers used can vary widely depending on the religious beliefs and traditions of the practitioner. In Christianity, exorcisms are typically associated with the Catholic Church, but other Christian denominations may also perform them. When dealing with specific demonic entities like Beelzebub, Mammon, and Leviathan, practitioners would likely follow established exorcism rituals found in their religious texts or traditions. Here's a general overview based on Christian practices:
+
 > Beelzebub:
 * •	Beelzebub is one of the highest-ranking demons in Christian beliefs.
 * •	An exorcism of this would involve invoking the power of God, would be done with exorcism prayers or Lord’s payers.
 * •	The ritual can use the sign of the cross, holy water, and blessed oil.
-INSECT RELATED SYMBOLS
+> INSECT RELATED SYMBOLS
+
 > Mammon:
 * •	Mammon is known for the love of money and material wealth.
 * •	The rituals that are done involve the prays that go against greed and temptations of materialism.
 * •	Items that can be used are symbols of wealth like gold or currency symbols.
-WEALTH AND MATERIALISM SYMBOLS
+> WEALTH AND MATERIALISM SYMBOLS
+
 > Leviathan:
 * •	The demon is associated with the sea and chaos from the biblical traditions.
 * •	Exorcising this demon may contain praying for the restoration of order and casting of chaotic influences.
 * •	The use of items are Symbols of authority, such as crosses or religious artifacts that control over the spiritual realm.
-SEA-RELATED ELEMENTS AND CHAOS SYMBOLS
+> SEA-RELATED ELEMENTS AND CHAOS SYMBOLS
 
 > All rituals use the follow items as well:
 * •	Holy Water
