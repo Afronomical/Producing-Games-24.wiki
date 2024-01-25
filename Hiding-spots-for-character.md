@@ -3,6 +3,15 @@ Suitable hiding spots for the game would be closets, cabinets, under beds, and h
 
 These hiding sports should be scarce and should prove valuable and not too out of reach for the players but also give a feeling for the player that when the demon IS on the hunt a chase is possible to allow the player to go and find a hiding spot nearby to conceal the player from the demon, however, these spots shouldn’t give any benefits and do nothing when the player enters the spot.
 
+# Locations
+* The places of these hiding spots would be sparse and in different locations, for the closets they'd be built in the walls and they'd be small rooms but enough room for the player to hide in.
+
+* The cabinets would be out in the open spaced out very wide from any patients room, but would alert the demon with the shutting noise.
+
+* Hiding under beds in the patients room would be possible, but it is the worst spot out of the rest of them as it has the potential to house the demon
+
+* Players can hide around corners to peek and see if there is any danger closing in on them and giving them time to think of an escape plan to the safe room or another hiding spot.
+
 
 # Image Examples
 ![Man peeking round a corner](https://www.shutterstock.com/shutterstock/photos/46149493/display_1500/stock-photo-scared-man-looking-around-corner-46149493.jpg)
