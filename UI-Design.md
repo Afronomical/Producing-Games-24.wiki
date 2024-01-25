@@ -1,12 +1,12 @@
-**Core  Themes**
+# **Core  Themes**
 Gritty Dark Medical Supernatural
 
-**MOOD BOARD**
+# **MOOD BOARD**
 https://drive.google.com/file/d/1cKsTlI3tXDAGpl-wFmTxy9j70ZdOTAEn/view?usp=sharing	
 
-**Rules and guidelines**
+## **Rules and guidelines**
 
-**Typography**
+### **Typography**
 Fonts-- text sizes
 
 Medical record fonts examples/ potential fonts 
@@ -23,7 +23,7 @@ Example of book fonts examples/ potential fonts
 
 
 
-**Iconography**
+### **Iconography**
 Inventory icons/visuals
 
 HUD Symbols
@@ -38,12 +38,12 @@ HUD Symbols
 Icon sizes
 
 
-**Shape language**
+### **Shape language**
 Basic shape meanings
 
-**Colour**
+### **Colour**
 
 Ui colour palate
 
-**Animation**
+### **Animation**
 
