@@ -6,30 +6,45 @@ The character is a nun that has been hired by a religious agency (catholic Churc
 ***
 ## Mechanics
 
-
-Theme and Setting
-
-
 Gameplay Mechanics 
-Player movement
 
-Strafe in a direction.- WASD/ Left stick 
+Player Controls:
+
+Move in a direction- WASD/ Left stick 
 
 Look Around- Mouse/ Right Stick
 
-Toggle between inventory slots- Mouse Wheel/Numpad/D-Pad
-Flashlight 
+Toggle between inventory slots- Mouse Wheel/Numpad/Top Bumpers
+
+Crouch- Shift/ L3
+- Makes you less visible, and move quieter, but much slower
+
+Sprint- Ctrl/ R3
+- Makes you move faster, but you make much more noise, and the sprint time is low. (Plus, this could upset patients that see or hear you, leading to more volatile behaviour?)
+
 
 Inventory system
 A toggle bar of several slots the player can toggle through to pick up and use. These objects can be interacted with by toggling over to the desired item before interacting with the left click/interact button
 
 Interact With World: F key / A button
+
 Flashlight- toggle on and off  E Key/ X button
-Interactibles:
+
+Interacting with the world includes:
 * Pick up objects
 * Open Door
 * Peek through windows
+
+
+### NOTE:
+The following are mechanics focused more on the nursing sim side of the game, and not all of them should be here. As soon as there is a dedicated page for this made by the GD in charge, any excess should be moved there.
+
 Checklist of hourly tasks - these are stored on a clipboard the character must check to make sure they complete their tasks- these tasks will range from checking vitals, administering medicine and making sure the patients are in their beds.
+- The checklist should be something you take from the office. You can choose not to take it, for more inventory space
+
 Tablet With patient bios and basic vitals. There is a tablet with basic information about the player bios, like if they are in bed, if they're flatlining, and other basic info. During hunts the tablet stops showing any information.
+- You can also choose not to take the tablet with you
+
 Giving shots to patients to sedate patients who are upset or mad this is used to escort patients back to bed and take up inventory slots. 
+
 Attaching/checking Cardio gram machines check the pulse of patients and are required to be reattached to patients to check off the patient being safe in bed.
