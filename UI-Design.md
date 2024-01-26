@@ -9,7 +9,8 @@ https://drive.google.com/file/d/1cKsTlI3tXDAGpl-wFmTxy9j70ZdOTAEn/view?usp=shari
 ### **Typography**
 Fonts-- text sizes
 
-Medical record fonts examples/ potential fonts 
+Medical record fonts examples/ potential fonts
+*  https://www.dafont.com/ghastly-panic.font
 * https://www.fontspace.com/2peas-scrapbook-font-f3852	 
 * https://www.fontspace.com/messyhand-font-f23988	
 * https://www.fontspace.com/get-the-point-font-f2742	
