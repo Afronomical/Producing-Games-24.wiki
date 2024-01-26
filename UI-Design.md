@@ -44,7 +44,7 @@ Basic shape meanings
 
 ### **Colour**
 
-Ui colour palate
+Ui colour palate examples to be changed or updated some portions of the colour schemes are just accent colors used to draw player eyes to important info
 
 Book colours palate and other menus
 ![Demonic book colour scheme](https://github.com/Afronomical/Producing-Games-24/assets/124534860/f20ed227-6e4f-4c40-984b-4573c9c2c882)
