@@ -60,3 +60,12 @@ Pager computer colours
 
 ### **Animation**
 
+basic button selection animations 
+paper burning up as selection animation 
+example quick burn-up animation of paper 
+leaving behind burning hot coal letters
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/b5c789d0-f66a-460a-b0d2-66ffc9bdd1dd)
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/1268ac7c-be52-414e-a964-bee076320924)
+
