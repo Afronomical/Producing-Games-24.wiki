@@ -41,6 +41,7 @@ Icon sizes
 
 ### **Shape language**
 Basic shape meanings
+![Shape language](https://github.com/Afronomical/Producing-Games-24/assets/124534860/e86f11ea-b7fb-4175-8ecb-d5d5bd45c6c7)
 
 ### **Colour**
 
