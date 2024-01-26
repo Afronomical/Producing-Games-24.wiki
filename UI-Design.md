@@ -46,5 +46,17 @@ Basic shape meanings
 
 Ui colour palate
 
+Book colours palate and other menus
+![Demonic book colour scheme](https://github.com/Afronomical/Producing-Games-24/assets/124534860/f20ed227-6e4f-4c40-984b-4573c9c2c882)
+ 
+
+
+clipboard colours
+![medical record clipboard color scheme](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9fd9d874-d19e-4c4c-bb9a-9ccc10f20615)
+
+Pager computer colours
+![AdobeColor-pager colour scheme](https://github.com/Afronomical/Producing-Games-24/assets/124534860/a0ba5642-b82d-4082-b09e-654fc75dde7e)
+
+
 ### **Animation**
 
