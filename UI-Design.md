@@ -70,3 +70,18 @@ leaving behind burning hot coal letters
 
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/1268ac7c-be52-414e-a964-bee076320924)
 
+##  Potential wireframe ideas
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9e04c571-6f62-4d3e-89f1-2aa903492e3b)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/878e332d-f9ad-44d8-a5ea-d0e72df5a7b0)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/b8fcccf7-0be9-4988-b379-78955ab95ecf)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/5e35c71d-5162-4774-ab83-e3ca1e195801)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/e2f656a0-6b4b-4a4c-a4a7-688010f364e7)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/d793222c-8803-44fd-829b-228822ec512f)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/917f2075-9bd0-433e-bc2e-ad283746acb0)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/d3304c5e-b6dc-4f38-918e-09ad544499ce)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/e6fca6e6-861a-49f8-abae-e30c4fe96c91)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9bda29ea-74c0-4847-ad7e-a4ef95b7af7a)
+
+
+
