@@ -1,4 +1,4 @@
-# Horror Elements
+# Horror Elements (DRAFT, Can be edited if incorrect)
 
 ## Possession Signs
 
