@@ -49,6 +49,23 @@ It's important to note that beliefs and practices surrounding exorcisms can vary
 The effectiveness of an exorcism is believed to come from the spiritual authority of the practitioner, the power of prayer, and the divine intervention sought. The items used are considered tools and symbols within the context of the religious tradition, helping to focus the practitioner's intention and faith.
  
 
+***
+
+
+Interactable props will be categorised based on their importance to the game and to the player.
+
+| Importance Index | Name | Description | Example |
+| --- | --- | --- | --- |
+| 5 | Must Have | Props that are used for all demons or to beat the game | Holy Water |
+| 4 | Demon Specific | Props that are used for specific demons to exercise them | Leviathan's Chalice |
+| 3 | Patient Specific | Props used on the patients or specific patients before they turn into a demon | Specific medicines |
+| 2 | Puzzles | Props used in puzzles or to unlock new areas | Keys |
+| 1 | Environmental Props | Props the player is able to interact with, but have no significance to the game apart from space filler | Cups, blank paper sheets |
+
+
+***
+
+
 Any questions with this page, please message me or @ me on discord "Sam Nuttall"
 
 Interactable Props:
