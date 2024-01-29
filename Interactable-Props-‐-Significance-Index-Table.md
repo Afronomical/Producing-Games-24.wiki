@@ -12,7 +12,7 @@ If any changes need to be made that you feel will fit better, please @ me on the
 
 > This will take some time, please allow time for the table to be updated
 
-> Order within each index does not matter, only the index number
+> Order within each index does not matter, only the index number is the part that is important
 
 | Significance Index No. | Prop Name | Description |
 | --- | --- | --- |
