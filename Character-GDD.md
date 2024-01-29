@@ -43,15 +43,18 @@ Interacting with the world includes:
 
 
 
-### NOTE:
-The following are mechanics focused more on the nursing sim side of the game, and not all of them should be here. As soon as there is a dedicated page for this made by the GD in charge, any excess should be moved there.
+## Sim Mechanics
 
 Checklist of hourly tasks - these are stored on a clipboard the character must check to make sure they complete their tasks- these tasks will range from checking vitals, administering medicine and making sure the patients are in their beds.
 - The checklist should be something you take from the office. You can choose not to take it, for more inventory space
+- The Checklist will have the starting tasks on it, but finding more things that are wrong will add tasks too it.
 
-Tablet With patient bios and basic vitals. There is a tablet with basic information about the player bios, like if they are in bed, if they're flatlining, and other basic info. During hunts the tablet stops showing any information.
+Tablet with patient bios and basic vitals. There is a tablet with basic information about the player bios, like if they are in bed, if they're flatlining, and other basic info. During hunts the tablet stops showing any information.
 - You can also choose not to take the tablet with you
 
 Giving shots to patients to sedate patients who are upset or mad this is used to escort patients back to bed and take up inventory slots. 
 
 Attaching/checking Cardio gram machines check the pulse of patients and are required to be reattached to patients to check off the patient being safe in bed.
+
+# Prototype Requirements
+The player has to be able to expend a medicine bottle from their inventory by interacting with a patient, and this has to be flagged by the quest system (which will eventually be put into the checklist)
