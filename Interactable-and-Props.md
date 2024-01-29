@@ -1,4 +1,4 @@
-Hi all. This page will be dedicated to everything that can be interacted with the character, whether that being objects that are stuck in place such as a door, or, an item you can pick up such as a kay. Everything will be sectioned out so everyone can see what is needed, everything will be on the mega sheet for people to tick off when the artists have made the assets. All assets will be labeled for any specifics (Dirty, broken, worn down) otherwise if nothing is labeled, it will most likely be a generic prop.
+Hi all. This page will be dedicated to everything that can be interacted with the character, whether that being objects that are stuck in place such as a door, or, an item you can pick up such as a kay. Everything will be sectioned out so everyone can see what is needed, everything will be on the mega sheet for people to tick off when the artists have made the assets. All assets will be labelled for any specifics (Dirty, broken, worn down) otherwise if nothing is labelled, it will most likely be a generic prop.
 
 
 ***
@@ -33,10 +33,10 @@ Exorcisms are ritualistic practices performed in various religious traditions to
 > Leviathan:
 * •	The demon is associated with the sea and chaos from the biblical traditions.
 * •	Exorcising this demon may contain praying for the restoration of order and casting of chaotic influences.
-* •	The use of items are Symbols of authority, such as crosses or religious artifacts that control over the spiritual realm.
+* •	The use of items are Symbols of authority, such as crosses or religious artefacts that control over the spiritual realm.
 > SEA-RELATED ELEMENTS AND CHAOS SYMBOLS
 
-> All rituals use the follow items as well:
+> All rituals use the following items as well:
 * •	Holy Water
 * •	Blessed Oil
 * •	Religious Symbols
@@ -56,8 +56,8 @@ Interactable props will be categorised based on their importance to the game and
 
 | Importance Index | Name | Description | Example |
 | --- | --- | --- | --- |
-| 5 | Must Have | Props that are used for all demons or to beat the game | Holy Water |
-| 4 | Demon Specific | Props that are used for specific demons to exercise them | Leviathan's Chalice |
+| 5 | Must Have | Props that are used for all demons or to beat the game | Holy Water, Incense |
+| 4 | Demon Specific | Props that are used for specific demons to exercise them | Gold to fight Mammon, Crosses to fight Leviathan |
 | 3 | Patient Specific | Props used on the patients or specific patients before they turn into a demon | Specific medicines |
 | 2 | Puzzles | Props used by the player in puzzles or unlocking new areas of the map to explore | Keys |
 | 1 | Environmental Props | Props the player is able to interact with, but have no significance to the game apart from space filler | Cups, blank paper sheets |
