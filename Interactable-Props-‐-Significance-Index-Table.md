@@ -1,8 +1,12 @@
-Table showing the how significant each prop is/should be to the overall game. To see what the Significance Index is, go to the Interactable and Props page in the wiki and scroll to the bottom
+Table showing the how significant each prop is/should be to the overall game.
 
 ***
 
+To see what the Significance Index is, go to the Interactable and Props page in the wiki and scroll to the bottom
+
 Everything included in this table is taken from the megasheet: https://ssu-my.sharepoint.com/:x:/g/personal/kostas_dokos_solent_ac_uk/EbQUqOw-yYVAlWL_oE3DaoABaF7zxigm-b7Ps2ZRIUwPqQ?e=BDrt4b
+
+If any changes need to be made that you feel will fit better, please @ me on the Discord, @ Josh Merrin
 
 ***
 
