@@ -52,9 +52,9 @@ The effectiveness of an exorcism is believed to come from the spiritual authorit
 ***
 
 
-Interactable props will be categorised based on their importance to the game and to the player.
+Interactable props will be categorised based on their significance to the game and to the player.
 
-| Importance Index | Name | Description | Example |
+| Significance Index | Name | Description | Example |
 | --- | --- | --- | --- |
 | 5 | Must Have | Props that are used for all demons or to beat the game | Holy Water, Incense |
 | 4 | Demon Specific | Props that are used for specific demons to exercise them | Gold to fight Mammon, Crosses to fight Leviathan |
