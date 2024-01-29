@@ -40,6 +40,7 @@ Interacting with the world includes:
 * Peek through windows
 * Interact with computers in the office
 * Interact with nurse sim elements (cardiograms and the like)
+* Hide in hiding place
 
 
 
@@ -58,3 +59,5 @@ Attaching/checking Cardio gram machines check the pulse of patients and are requ
 
 # Prototype Requirements
 The player has to be able to expend a medicine bottle from their inventory by interacting with a patient, and this has to be flagged by the quest system (which will eventually be put into the checklist)
+
+The player has to be able to hide in certain places. For the prototype, there should be a cupboard somewhere that can be hidden in, but ideally this would be easy to apply to any potential hiding place.
