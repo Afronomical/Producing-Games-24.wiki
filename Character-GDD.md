@@ -63,3 +63,11 @@ The player has to be able to expend a medicine bottle from their inventory by in
 
 ### Hiding
 The player has to be able to hide in certain places. For the prototype, there should be a cupboard somewhere that can be hidden in, but ideally this would be easy to apply to any potential hiding place. There is no current need for animations, but the code needs to allow one being put in later.
+
+# Stretch Goals
+### Torch brightness levels
+Pressing the G button will cycle through four brightness settings on the torch: Off, 1/3 light, 2/3 light and full light.
+
+### Sprint Limit
+Running for long periods of time will cause the player to be unable to keep running while it recharges. The player doesn't need to be able to see this bar. The specific length of time is up for balancing, so it needs to be easy to change. For now, the time to recharge fully from nothing should be 3 seconds, the amount of time you can run for should be 10 seconds, and if the player stops running before the time runs out, it should recharge at a rate of 1 second per second. If the player has less than 3 seconds left, they shouldn't be able to start running at all, and if they run out of stamina they shouldn't be able to start running until the stamina is full.
+
