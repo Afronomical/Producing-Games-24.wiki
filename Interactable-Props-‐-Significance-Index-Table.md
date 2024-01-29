@@ -2,12 +2,36 @@ Table showing the how significant each prop is/should be to the overall game. To
 
 ***
 
+Everything included in this table is taken from the megasheet: https://ssu-my.sharepoint.com/:x:/g/personal/kostas_dokos_solent_ac_uk/EbQUqOw-yYVAlWL_oE3DaoABaF7zxigm-b7Ps2ZRIUwPqQ?e=BDrt4b
+
+***
+
 > This will take some time, please allow time for the table to be updated
+
+> Order within each index does not matter, only the index number
 
 | Significance Index No. | Prop Name | Description |
 | --- | --- | --- |
-| 5 |  |  |
-| 4 |  |  |
-| 3 |  |  |
-| 2 |  |  |
-| 1 |  |  |
+| 5 | Demon Info Book |  |
+| 5 | Clipboard | Includes quest information for the player |
+| 5 | Holy Water |  |
+| 5 | Blessed Oil |  |
+| 5 | Melted Candles |  |
+| 5 | Hanging Incense |  |
+| 5 | Standard Incense |  |
+|  |  |  |
+| 4 | General Kitchen Appliances | Can be used to excorcise the Mammon demon |
+| 4 | Rosary Beads | Can be used to excorcise the Beelzebub (?) demon |
+|  |  |  |
+| 3 | Medicine Bottle |  |
+| 3 | Syringe |  |
+|  |  |  |
+| 2 | Chalice | Used for one of the puzzles |
+| 2 | General Kitchen Appliances | Used for some puzzles |
+| 2 | Flashlight | Will be used to navigate and complete certain puzzles |
+| 2 | Food Trays | Used for some puzzles |
+|  |  |  |
+| 1 | General Kitchen Appliances | Used for set dressing, while also being able to pick them up |
+|  |  |  |
+| Unknown | Demonic Chalice | Context for the use of this prop is unknown |
+| Unknown | Sacrificial Knife | Context for the use of this prop is unknown |
