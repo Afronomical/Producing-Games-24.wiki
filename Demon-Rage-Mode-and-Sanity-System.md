@@ -30,7 +30,6 @@ Return the NPC to bed| +5 | Soothes NPCs worries
 Leaving NPC mid-escort | -10 | Causes panic
 ---|---|---
 Singing gospel NPC Event | +20 | Increases overall sanity
----|---|---
 Praying NPC event | +10 | Increases overall sanity
 
 
