@@ -16,3 +16,16 @@ A high-pitched whistle is heard when Leviathan steps on the scene, using steam/m
 
 Whether it's the dysfunctional medical tech or an odd amount of flies, an incessent buzzing is heard in the halls, sign of Beelzebub getting accustomed to their new vessel. Inexplicable hazes of darkness are seen in rooms.
 
+
+# Event System
+ The event system is made up of multiple events that affect the level and the player's experience. These are divided into dynamic events and idle events. Dynamic events are triggered by walking into the event triggers spread across the level.  Idle triggers are decided and executed when the level is loaded at every new hour. 
+## Dynamic Events
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/1f37d52c-d232-47cb-8ddd-1c0c052d8ea2)
+### Defamed crosses 
+Crosses will be spread across the level on pegs/nails. The player will be able to pick up and place crosses on pegs.
+When passing near a cross or at the event trigger location the cross has a chance of inverting or getting thrown from its peg. These will also have an additional audio queue. This will require the player to pick up and replace the cross with the peg. This additional optional task is given to reduce the chance of demon activity.
+
+## Idle events
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9b913603-4caa-4401-8c92-74aa3b2bc168)
+
+
