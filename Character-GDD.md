@@ -16,10 +16,10 @@ Look Around- Mouse/ Right Stick
 
 Toggle between inventory slots- Mouse Wheel/Numpad/Top Bumpers
 
-Crouch- Shift/ L3
+Crouch- Ctrl/ L3
 - Makes you less visible, and move quieter, but much slower
 
-Sprint- Ctrl/ R3
+Sprint- Shift/ R3
 - Makes you move faster, but you make much more noise, and the sprint time is low. (Plus, this could upset patients that see or hear you, leading to more volatile behaviour?)
 
 Jump- Space/ Y Button
