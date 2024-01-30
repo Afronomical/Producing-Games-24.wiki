@@ -1,6 +1,9 @@
 # Early Content
 This is rushed documentation, and as such focuses purely on the most basic aspects of the patient behaviour, and seeks to set out proper methods of communicating about the patients more than anything
 
+## Patient Stats
+Patients may eventually have many stats tied to them, but right now each patient will have a unique name, and a personal health stat, both starting at and being capped at 20, with no current lower limit.
+
 ### Patient States
 State Name | Behaviour | Triggers | Ending
 ---|---|---|---
