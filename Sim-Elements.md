@@ -31,3 +31,6 @@ Heart attacks | NPC's Bed | From the start of the event a timer will be set. Aft
 
 ### Heart Attack chance to happen
 The logic behind the heart attack chance to happen is that every one health the patient loses is a 5 percent higher chance the patient will have a heart attack. This is the primary (and currently only) way a patient can die. It also means that at 0 health, there is a 100% chance the patient will have this event trigger, unless they wander, but the player can still save them.
+
+# State Machine
+For this to be possible, there will need to be a state machine, capable of interfacing with other state machines in the game, specifically the NPC machine, communicating with the santiy meter, and holding these states, as well as picking tasks according to the set chances.
