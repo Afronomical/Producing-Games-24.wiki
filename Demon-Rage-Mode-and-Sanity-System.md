@@ -9,7 +9,8 @@ Higher sanity causes the demon's speed to increase and increases the demon's abi
 ### Events that effect Sanity
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/c2eb5165-ae89-4b4b-bb32-602db79b4328)
 
-Sanity reduction | Sanity Changes | Extra info 
+Sanity reduction | Sanity Changes | Extra info
+---|---|---
 New Hour sanity reduction| -20 | The hours slowly wear away sanity
 Sanity reduction over time| -2 per 15 minutes of in-game hour time
 Completing an hourly task| +2 | Increasing overall sanity and morale
