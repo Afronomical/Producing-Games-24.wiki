@@ -10,9 +10,12 @@ Cardiogram | NPC's Bedside | You have to check the cardiogram | 80% | chance of 
 Food | NPC's Bed | You have to get them food from the kitchen | 40% | Chance of patient wandering increases 200%, patient loses 1 health | feeding the patient successfully will bring the chance of that patient wandering down to its default value
 Update Board | End of NPC's Bed | You have to update their board at the end of the bed, recording their state | 80% | -1 sanity, if the patient is the possesed patient, -10 sanity instead | Can't happen at the same time as cardiogram
 Check comfort | NPC's Bed | Check the patient is comfy | 50% | -1 sanity, patient loses 1 health | Ideally this will include voice lines that change with sanity level
+Pray | Altar | You have to pray for 5 seconds at the altar | 30% | -2 sanity | +4 additional sanity
 
 ### Chance to Happen
 Every shift, for each patient you have 2 tasks, from the table. These are the tasks you can find on the checklist. Each patients tasks will be different, i.e no patient could have pills twice, but more than one patient can have pills. The task chance shouldn't change while the game is running.
+
+There are also generic tasks. These are not directily associated with an patient, and as such, it is possible to have no generic tasks, although there is a maximum of 2 generic tasks as well.
 
 ### Location
 Any task that is set to the NPC's bed requires them to be there. If they have wandered off, you have to bring them back before you can complete the tasks. The negative effects of the task still trigger if the patient isn't there.
@@ -27,4 +30,4 @@ Broken Cardiogram | NPC's Bed | The cardiogram needs to be fixed before it will 
 Heart attacks | NPC's Bed | From the start of the event a timer will be set. After that amount of time, the patient will have a heart attack. If the player doesn't interact with them within 20 seconds, the patient will die. | 100 - patient health * 5 | If the cardiogram is working, it will alert the pager. Alternatively, the player going into the room. | This is the primary method of patients dying. This can also only happen if the patient is in there bed, and succeeding at the check will give the patient 1 health.
 
 ### Heart Attack chance to happen
-The purpose of the heart attack chance to happen
+The logic behind the heart attack chance to happen is that every one health the patient loses is a 5 percent higher chance the patient will have a heart attack. This is the primary (and currently only) way a patient can die. It also means that at 0 health, there is a 100% chance the patient will have this event trigger, unless they wander, but the player can still save them.
