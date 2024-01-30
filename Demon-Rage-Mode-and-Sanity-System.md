@@ -9,6 +9,30 @@ Higher sanity causes the demon's speed to increase and increases the demon's abi
 ### Events that effect Sanity
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/c2eb5165-ae89-4b4b-bb32-602db79b4328)
 
+Sanity reduction | Sanity Changes | Extra info 
+---|---|---
+New Hour sanity reduction| -20 | The hours slowly wear away sanity
+---|---|---
+Sanity reduction over time| -2 per 15 minutes of in-game hour time | 
+---|---|---
+Completing an hourly task| +2 | Increasing overall sanity and morale
+---|---|---
+Resetting defamed cross-es| +2 | Restores the faith in the power of Christ
+---|---|---
+Defamed crosses not fixed at the end of the hour | -5 per cross | Allows for more demonic energy to effect the church
+---|---|---
+Completing all hourly tasks|+4|Increases overall sanity and morale
+---|---|---
+NPC out of bed at the end of the hour|-10|NPCs out of bed
+---|---|---
+Return the NPC to bed| +5 | Soothes NPCs worries
+---|---|---
+Leaving NPC mid-escort | -10 | Causes panic
+---|---|---
+Singing gospel NPC Event | +20 | Increases overall sanity
+---|---|---
+Praying NPC event | +10 | Increases overall sanity
+
 
 
 
