@@ -46,7 +46,8 @@ A toggle bar of several slots the player can toggle through to pick up and use. 
 * Interact with nurse sim elements (cardiograms and the like)
 * Hide in hiding place
 
-
+# Health
+The player is not going to have a strict health system. Instead, when the demon catches them, they will immediatly be "possesed". The screen will black out, and they will wake up at the start of the next hour, in the location they were caught. They may be missing items. They will be missing the clipboard, and any other item they would normally collect at the beginning of the hour. The sanity will have gone down by an additional 10, on top of the hourly rate. Every patients health will have gone down by 3.
 
 ## Sim Mechanics
 
