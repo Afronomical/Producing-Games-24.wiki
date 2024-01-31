@@ -281,8 +281,41 @@ If any changes need to be made that you feel will fit better, please @ me on the
 | Unknown | Demonic Chalice | Context for the use of this prop is unknown |
 
 ## Friendly NPCS
+###  Patient Stats
+Patients may eventually have many stats tied to them, but right now each patient will have a unique name, and a personal health stat, both starting at and being capped at 20, with no current lower limit.
+
+**Patient States**
+State Name | Behaviour | Triggers | Ending
+---|---|---|---
+Wandering | Moving almost randomly, and very slowly, avoiding objects or walls | The wandering event listed in Sim | The player interacting with the patient
+Escorted | Moving back to their room, moving at the player's walk speed, avoiding objects or walls | The player bringing the patient out of wandering state | Either getting back to their bed, or being left by the player
+Abandoned | Standing still in place | The player leaving a specific radius around them while they were being escorted | The player reentering their radius, which sets them back to escort, or the night ends, setting them back to wandering
+In Bed | Lying in bed, doing nothing | The game beginning, or them reaching their bed while being escorted | The wandering event, dying
+Dead | The patient is not interactable, but is still in the bed, limp | Heart attack | None
+
 
 ## Demons/ Enemies
+
+### Possession behaviours
+Gluttony: NPC tries to eat other patients and the player.
+
+Greed: Steals items and moves them (off-screen), steals medicine and consumes it, drug-induced rage towards the player.
+
+Envy: Jealous of player, tries to trick player into thinking they are a different patient, tries to kill player because they want to be you / bring you down so that they are better than you.
+
+Various voice lines
+Normal patient and possessed lines. Different for each sin, acts as a hint to the player as to which demon it is. E.g. Envy lines talk about wanting things, maybe obsession towards the player?
+
+ Visual indicators
+Gluttony: More visible blood around mouth as night progresses, slows down?
+
+Greed: More items move / move more frequently, more medicine is used up, more erratic?
+
+Envy: Voice lines get more obsessive and patient starts to stalk player?
+
+_Patient sanity_
+_Each possessed patient has different states of possession that worsen over time. Behaviour will start out as very normal and will devolve throughout the night, leading to it being obvious who the possessed patient is and who they are possessed by._
+
 
 
 ***
@@ -370,6 +403,37 @@ If any changes need to be made that you feel will fit better, please @ me on the
 ## NPCS
 
 ## Demons
+Any and all narrative research
+
+**WILL BE UPDATED**
+
+***
+
+###  **Leviathan - Demon of Envy - Serpent of the Abyss**
+
+Religious Texts: 
+* Book of Enoch: He is described as female in this text.
+* Jewish Midrash: There were 2 serpents, one male, one female. The female was killed, and the male is Leviathan.
+* Talmud Baba Bathra: Leviathan was killed, skinned and his flesh was eaten. His skin was used as a tent for the banquet and the leftover skin was put on the walls of Jerusalem to illuminate them.
+
+Physical Descriptions:
+* 300 meters long
+* Horns with an inscription: _'I am one of the meanest creatures that inhabit the sea. I am three hundred miles in length, and enter this day into the jaws of the Leviathan'._
+* Eyes glow and are incredibly bright.
+
+Miscellaneous:
+* Demon of Envy
+* When hungry, he boils the sea with his mouth.
+* His ritual item is a chalice. (Satanic Bible)
+* Demon of the West (Satanic Bible)
+* He is opposed by St. Peter (The 1st of the 12 Apostles)
+* Encourages humans to participate in heresy and secrecy.
+
+Rough concept for artists to use as a reference (Made by Ari):
+![Leviathan Concept](https://github.com/Afronomical/Producing-Games-24/assets/124400687/93a7ca49-1160-4e15-93c2-3c43710d4032)
+
+***
+
 
 ## Interactable Lore 
 
