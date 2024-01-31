@@ -34,6 +34,7 @@ If any changes need to be made that you feel will fit better, please @ me on the
 | 2 | General Kitchen Appliances | Used for some puzzles |
 | 2 | Flashlight | Will be used to navigate and complete certain puzzles |
 | 2 | Food Trays | Used for some puzzles |
+| 2 | Locker | Able to be hidden inside of |
 |  |  |  |
 | 1 | General Kitchen Appliances | Used for set dressing, while also being able to pick them up |
 |  |  |  |
