@@ -46,7 +46,7 @@ Interacting with the world includes:
 
 ## Sim Mechanics
 
-There is now a seperate sim page.
+There is now a seperate sim page: https://github.com/Afronomical/Producing-Games-24/wiki/Sim-Elements
 
 # Prototype Requirements
 ### Medicine
