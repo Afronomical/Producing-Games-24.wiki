@@ -24,15 +24,27 @@
 # Concept 
 
 ***
-### Overview
+## Overview
 
-### Features
+## Features
 
-### Gameplay rules
+## Gameplay rules
+### **Gameplay LOOP **
 
-### Genre
+1. care for patient - finding and giving medicine
+2. hide from demon - after certain amount of time patient goes into rage mode each demon has different behaviour (but not too different) change in display/cue to show that player has left sim mode and entered stealth mode
+3. exorcise demon - find the items that relate to the assigned demon and bring them to the altar and interact into the locations around the altar, interact with the altar to exorcise them.
 
-### Platform
+### Player Flow  Game Walkthrough 
+Start in the study, Pick up clipboard and the first door opens go through the chapel into the corridor, follow down into basement collect medicine (from random location) and bring to patient and give it to them go back to chapel and collect exorcism item (from random location) bring to altar and commit exorcism
+
+Stretch Goals - identification of demon/patient, extended sim mechanics, keys and doors,
+
+
+
+## Genre
+
+## Platform
 
 ***
 
@@ -41,15 +53,146 @@
 
 ***
 
-### Control Scheme
+## Control Scheme
+### Player Controls:
 
-### Movement
+Move in a direction- WASD/ Left stick
 
-### Interactions
+Look Around- Mouse/ Right Stick
 
-### Friendly NPCS
+Toggle between inventory slots- Mouse Wheel/Numpad/Top Bumpers
 
-### Demons/ Enemies
+Crouch- Ctrl/ L3
+
+* Makes you less visible, and move quieter, but much slower
+
+Sprint- Shift/ R3
+
+* Makes you move faster, but you make much more noise, and the sprint time is low. (Plus, this could upset patients that see or hear you, leading to more volatile behaviour?)
+
+Jump- Space/ Y Button
+
+Not certain it is needed? Very low priority for now.
+Inventory system A toggle bar of several slots the player can toggle through to pick up and use. These objects can be interacted with by toggling over to the desired item before interacting with the left click/interact button
+
+* The current size of the inventory is unknown, as it will depend on what the nurse sim and exorcism requires, so any implemented inventory needs to be flexible in size for now.
+
+Interact With World: E key / A button
+
+Flashlight- toggle on and off F Key/ X button
+
+Interacting with the world includes:
+
+* Pick up objects
+* Open Doors
+* Peek through windows
+* Interact with computers in the office
+* Interact with nurse sim elements (cardiograms and the like)
+* Hide in hiding place
+
+## Gameplay mechanics
+
+### **Sim Mechanics**
+
+Checklist of hourly tasks - these are stored on a clipboard the character must check to make sure they complete their tasks- these tasks will range from checking vitals, administering medicine and making sure the patients are in their beds.
+
+* The checklist should be something you take from the office. You can choose not to take it, for more inventory space
+* The Checklist will have the starting tasks on it, but finding more things that are wrong will add tasks too it.
+
+Tablet with patient bios and basic vitals. There is a tablet with basic information about the player bios, like if they are in bed, if they're flatlining, and other basic info. During hunts the tablet stops showing any information.
+
+* You can also choose not to take the tablet with you
+
+Giving shots to patients to sedate patients who are upset or mad this is used to escort patients back to bed and take up inventory slots.
+
+Attaching/checking Cardio gram machines check the pulse of patients and are required to be reattached to patients to check off the patient being safe in bed.
+
+Prototype Requirements
+
+**Medicine**
+
+The player has to be able to expend a medicine bottle from their inventory by interacting with a patient, and this has to be flagged by the quest system (which will eventually be put into the checklist). The interaction can only take place if the player has the medicine in their active inventory slot, and will immediatly empty their inventory slot. Their selected slot should stay the same, being the empty slot. There is currently no animation required, but later updates will likely add one. While the player is the one taking the action, and there is no current need for the NPC to respond, ideally there would be a flag launched by the NPC, even though it won't do anything, to prepare for changes that would need to be made later, when the NPC's would need to respond.
+
+### **Hiding**
+
+The player has to be able to hide in certain places. For the prototype, there should be a cupboard somewhere that can be hidden in, but ideally this would be easy to apply to any potential hiding place. There is no current need for animations, but the code needs to allow one being put in later.
+
+**Hiding locations** 
+Suitable hiding spots for the game would be closets, cabinets, under beds, and hidden corners should be good places to hide when playing the game.
+
+These hiding spots should be scarce and should prove valuable and not too out of reach for the players but also give a feeling for the player that when the demon IS on the hunt a chase is possible to allow the player to go and find a hiding spot nearby to conceal the player from the demon, however, these spots shouldn’t give any benefits and do nothing when the player enters the spot.
+
+** Locations**
+* The places of these hiding spots would be sparse and in different locations, for the closets they'd be built in the walls and they'd be small rooms but enough room for the player to hide in.
+
+* The cabinets would be out in the open spaced out very wide from any patients room, but would alert the demon with the shutting noise.
+
+* Hiding under beds in the patients room would be possible, but it is the worst spot out of the rest of them as it has the potential to house the demon
+
+* Players can hide around corners to peek and see if there is any danger closing in on them and giving them time to think of an escape plan to the safe room or another hiding spot.
+
+
+**Image Examples**
+![Man peeking round a corner](https://www.shutterstock.com/shutterstock/photos/46149493/display_1500/stock-photo-scared-man-looking-around-corner-46149493.jpg)
+
+![built in medical closet](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.closetworksinc.com%2Fwp-content%2Fuploads%2F2019%2F12%2Fmedoffice91.jpg&f=1&nofb=1&ipt=258ad8e07a49900e841423775d8713f007e498a1fef0ec6c1070e1b9d2bbb414&ipo=images)
+
+![Medical Cabinet](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.wmc-products.com%2Fwp-content%2Fuploads%2F2012%2F07%2F6112.png&f=1&nofb=1&ipt=d523fc6767756267a495677be6d6b1a69632aaa229821ca77b6e9c1565762a23&ipo=images)
+
+![Old medical bed](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi5.walmartimages.com%2Fasr%2Fdc59fbbd-76b1-4dce-a319-61f1e9dce06a_2.b998e9e33af0a6cddf55e2cdaa6eef13.jpeg&f=1&nofb=1&ipt=6873ad5bdd238ef9e6ef6ec42457fe31e9200108959c2eff62e3afb726d881c2&ipo=images)
+
+**Stretch Goals**
+### **Torch brightness levels**
+Pressing the G button will cycle through four brightness settings on the torch: Off, 1/3 light, 2/3 light and full light.
+
+### **Sprint Limit**
+Running for long periods of time will cause the player to be unable to keep running while it recharges. The player doesn't need to be able to see this bar. The specific length of time is up for balancing, so it needs to be easy to change. For now, the time to recharge fully from nothing should be 3 seconds, the amount of time you can run for should be 10 seconds, and if the player stops running before the time runs out, it should recharge at a rate of 1 second per second. If the player has less than 3 seconds left, they shouldn't be able to start running at all, and if they run out of stamina they shouldn't be able to start running until the stamina is full.
+
+### **Sanity Meter & Demon Rage Mode**
+The Sanity meter is an invisible stat of the overall sanity of all patients and the player. The player is affected more by demonic powers the lower the level of sanity. The player begins the game with 100 sanity and is affected hourly and through events. This is a losing battle the player partakes in as they will be trying to keep overall sanity as high as possible but events and the grind of the game will continue to wear and break down the patients and the player's sanity leading to increased demon activity.
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/63180bbf-8199-40af-b315-4aa8a494b3b3)
+
+ **Demon Rage Mode**
+Demon rage mode is when the demon's shadow or imp searches for the player. When demon rage mode begins an audio queue triggers a guttural scream and UI screen shake. The demon is spawned out of the player's sight and starts to path towards the player. The speed of the demon is based on the Sanity level. When a demon is running or moving towards the player the screen shakes within a certain distance. Demon spawn points are set based on the current level design based on the current player position.
+
+**Sanity level’s effect on Rage Mode**
+Higher sanity causes the demon's speed to increase and increases the demon's ability to search hiding spots for the player.
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/c49ad17c-4e44-4a30-88db-551579e4d877)
+Events that effect Sanity
+Sanity reduction | Sanity Changes | Extra info
+---|---|---
+New Hour sanity reduction| -20 | The hours slowly wear away sanity
+Sanity reduction over time| -2 per 15 minutes of in-game hour time
+Completing an hourly task| +2 | Increasing overall sanity and morale
+Resetting defamed cross-es| +2 | Restores the faith in the power of Christ
+Defamed crosses not fixed at the end of the hour | -5 per cross | Allows for more demonic energy to effect the church
+Completing all hourly tasks|+4|Increases overall sanity and morale
+NPC out of bed at the end of the hour|-10|NPCs out of bed
+Return the NPC to bed| +5 | Soothes NPCs worries
+Leaving NPC mid-escort | -10 | Causes panic
+Singing gospel NPC Event | +20 | Increases overall sanity
+Praying NPC event | +10 | Increases overall sanity
+
+### Event system
+The event system is made up of multiple events that affect the level and the player's experience. These are divided into dynamic events and idle events. Dynamic events are triggered by walking into the event triggers spread across the level.  Idle triggers are decided and executed when the level is loaded at every new hour. 
+## Dynamic Events
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/1f37d52c-d232-47cb-8ddd-1c0c052d8ea2)
+### Defamed crosses 
+Crosses will be spread across the level on pegs/nails. The player will be able to pick up and place crosses on pegs.
+When passing near a cross or at the event trigger location the cross has a chance of inverting or getting thrown from its peg. These will also have an additional audio queue. This will require the player to pick up and replace the cross with the peg. This additional optional task is given to reduce the chance of demon activity.
+
+## Idle events
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9b913603-4caa-4401-8c92-74aa3b2bc168)
+
+
+
+
+## Interactions
+
+## Friendly NPCS
+
+## Demons/ Enemies
 
 
 ***
@@ -57,38 +200,38 @@
 # Level Design
 
 ***
-### Overview
+## Overview
 
-### Study 
+## Study 
 
-### Chappel
+## Chappel
 
-### Patient Hallways
+## Patient Hallways
 
-### Patient Rooms
+## Patient Rooms
 
-### Basement
-
-***
-
-## Art
+## Basement
 
 ***
-### Overview
 
-### Mood board 
+# Art
 
-### Colour pallets
+***
+## Overview
 
-### Player character
+## Mood board 
 
-### Patients
+## Colour pallets
 
-### Demons/ Enemies
+## Player character
 
-### Interactables
+## Patients
 
-### Set/enviroment design
+## Demons/ Enemies
+
+## Interactables
+
+## Set/enviroment design
 
 
 ***
@@ -96,19 +239,19 @@
 # Audio
 
 ***
-### Overview
+## Overview
 
-### Background Music
+## Background Music
 
-### SFX for interactables
+## SFX for interactables
 
-### SFX for player
+## SFX for player
 
-### SFX for Friendly NPCs
+## SFX for Friendly NPCs
 
-### SFX for Enemies
+## SFX for Enemies
 
-### Voice Acting 
+## Voice Acting 
 
 
 ***
@@ -116,29 +259,29 @@
 # UI Design
 
 ***
-### Overview
+## Overview
 
-### UI Design Rules
+## UI Design Rules
 
-### UI Flowcharts
+## UI Flowcharts
 
-### UI Wireframes
+## UI Wireframes
 
 ***
 # Narrative
 
 ***
-### Overview
+## Overview
 
-### Player
+## Player
 
-### Setting
+## Setting
 
-### NPCS
+## NPCS
 
-### Demons
+## Demons
 
-### Interactable Lore 
+## Interactable Lore 
 
 ***
 
