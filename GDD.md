@@ -29,7 +29,7 @@
 ## Features
 
 ## Gameplay rules
-### **Gameplay LOOP **
+### Gameplay Loop
 
 1. care for patient - finding and giving medicine
 2. hide from demon - after certain amount of time patient goes into rage mode each demon has different behaviour (but not too different) change in display/cue to show that player has left sim mode and entered stealth mode
@@ -175,14 +175,13 @@ Singing gospel NPC Event | +20 | Increases overall sanity
 Praying NPC event | +10 | Increases overall sanity
 
 ### Event system
-The event system is made up of multiple events that affect the level and the player's experience. These are divided into dynamic events and idle events. Dynamic events are triggered by walking into the event triggers spread across the level.  Idle triggers are decided and executed when the level is loaded at every new hour. 
-## Dynamic Events
+The event system is made up of multiple events that affect the level and the player's experience. These are divided into dynamic events and idle events. Dynamic events are triggered by walking into the event triggers spread across the level.  Idle triggers are decided and executed when the level is loaded at every new hour.  **Dynamic Events**
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/1f37d52c-d232-47cb-8ddd-1c0c052d8ea2)
-### Defamed crosses 
+**Defamed crosses **
 Crosses will be spread across the level on pegs/nails. The player will be able to pick up and place crosses on pegs.
 When passing near a cross or at the event trigger location the cross has a chance of inverting or getting thrown from its peg. These will also have an additional audio queue. This will require the player to pick up and replace the cross with the peg. This additional optional task is given to reduce the chance of demon activity.
 
-## Idle events
+**Idle events**
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9b913603-4caa-4401-8c92-74aa3b2bc168)
 
 
