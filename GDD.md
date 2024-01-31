@@ -468,10 +468,88 @@ _Each possessed patient has different states of possession that worsen over time
 ## Overview
 
 ## UI Design Rules
+### **Typography**
+Fonts-- text sizes
+
+Medical record fonts examples/ potential fonts
+*  https://www.dafont.com/ghastly-panic.font
+* https://www.fontspace.com/2peas-scrapbook-font-f3852	 
+* https://www.fontspace.com/messyhand-font-f23988	
+* https://www.fontspace.com/get-the-point-font-f2742	
+
+Example of book fonts examples/ potential fonts 
+* https://www.fontspace.com/horror-type-font-f58322	
+* https://www.fontspace.com/beautiful-horror-font-f19353	
+* https://www.fontspace.com/chemos-font-f24068	
+* https://www.fontspace.com/a-theme-for-murder-font-f5275	
+* https://www.fontspace.com/blackcraft-font-f104766 
+
+
+
+### **Iconography**
+Inventory icons/visuals
+
+HUD Symbols
+*  Aiming Reticle
+*  Open/close doors 
+* Pickup object
+* Place object 
+* Hide behind/under the object
+* Interact with a patient
+* Settings menu icon
+
+Icon sizes
+
+
+### **Shape language**
+Basic shape meanings
+![Shape language](https://github.com/Afronomical/Producing-Games-24/assets/124534860/e86f11ea-b7fb-4175-8ecb-d5d5bd45c6c7)
+
+### **Colour**
+
+Ui colour palate examples to be changed or updated some portions of the colour schemes are just accent colors used to draw player eyes to important info
+
+Book colours palate and other menus
+![Demonic book colour scheme](https://github.com/Afronomical/Producing-Games-24/assets/124534860/f20ed227-6e4f-4c40-984b-4573c9c2c882)
+ 
+
+
+clipboard colours
+![medical record clipboard color scheme](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9fd9d874-d19e-4c4c-bb9a-9ccc10f20615)
+
+Pager computer colours
+![AdobeColor-pager colour scheme](https://github.com/Afronomical/Producing-Games-24/assets/124534860/a0ba5642-b82d-4082-b09e-654fc75dde7e)
+
+
+### **Animation**
+
+basic button selection animations 
+paper burning up as selection animation 
+example quick burn-up animation of paper 
+leaving behind burning hot coal letters
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/b5c789d0-f66a-460a-b0d2-66ffc9bdd1dd)
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/1268ac7c-be52-414e-a964-bee076320924)
+
 
 ## UI Flowcharts
 
 ## UI Wireframes
+###  Potential wireframe ideas
+**Drafts**
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9e04c571-6f62-4d3e-89f1-2aa903492e3b)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/878e332d-f9ad-44d8-a5ea-d0e72df5a7b0)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/b8fcccf7-0be9-4988-b379-78955ab95ecf)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/5e35c71d-5162-4774-ab83-e3ca1e195801)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/e2f656a0-6b4b-4a4c-a4a7-688010f364e7)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/d793222c-8803-44fd-829b-228822ec512f)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/917f2075-9bd0-433e-bc2e-ad283746acb0)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/d3304c5e-b6dc-4f38-918e-09ad544499ce)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/e6fca6e6-861a-49f8-abae-e30c4fe96c91)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9bda29ea-74c0-4847-ad7e-a4ef95b7af7a)
+
 
 ***
 # Narrative
