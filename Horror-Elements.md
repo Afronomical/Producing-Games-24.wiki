@@ -37,4 +37,4 @@ While exorcising, audio of faint demonic whispering and screaming will play as 3
 The player will have to sprint away from the demon when being chased, and there will be occasional hiding spots in the map, such as cupboards, under beds, or behind bookshelves. When hiding, the player may peek to check where the demon is while avoiding being seen.
 
 ### Patient Behaviour
-
+When a patient is possessed and chasing the player, they may climb up the walls and/or bend their limbs in unnatural ways. These limb movements will make a "cracking" noise similar to breaking bones.
