@@ -184,7 +184,42 @@ When passing near a cross or at the event trigger location the cross has a chanc
 **Idle events**
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9b913603-4caa-4401-8c92-74aa3b2bc168)
 
+###  Hourly task table
 
+For the purposes of right now, the reward for success is the reward listed in the rage mechanic table, i.e. +2 to sanity.
+
+Task name | Location | Effect | Chance To Happen | Cost of Failure | Extra info
+---|---|---|---|---|---
+Pills | NPC's Bed | You have to give them medicine bottles | 70% | patient loses 2 health |
+Injection | NPC's Bed | You have to give them an injection | 60% | -4 sanity |
+Cardiogram | NPC's Bedside | You have to check the cardiogram | 80% | chance of cardiogram breakage increases 100% | Only triggers if NPC is in bed, can't happen at the same time as update board
+Food | NPC's Bed | You have to get them food from the kitchen | 40% | Chance of patient wandering increases 200%, patient loses 1 health | feeding the patient successfully will bring the chance of that patient wandering down to its default value
+Update Board | End of NPC's Bed | You have to update their board at the end of the bed, recording their state | 80% | -1 sanity, if the patient is the possesed patient, -10 sanity instead | Can't happen at the same time as cardiogram
+Check comfort | NPC's Bed | Check the patient is comfy | 50% | -1 sanity, patient loses 1 health | Ideally this will include voice lines that change with sanity level
+Pray | Altar | You have to pray for 5 seconds at the altar | 30% | -2 sanity | +4 additional sanity
+
+**Chance to Happen**
+Every shift, for each patient you have 2 tasks, from the table. These are the tasks you can find on the checklist. Each patients tasks will be different, i.e no patient could have pills twice, but more than one patient can have pills. The task chance shouldn't change while the game is running.
+
+There are also generic tasks. These are not directily associated with an patient, and as such, it is possible to have no generic tasks, although there is a maximum of 2 generic tasks as well.
+
+** Location**
+Any task that is set to the NPC's bed requires them to be there. If they have wandered off, you have to bring them back before you can complete the tasks. The negative effects of the task still trigger if the patient isn't there.
+
+** Random Tasks**
+Random tasks are not registered on the checklist until you find a signifier of them, at which point the player will add it to the checklist themselves. These tasks can be requests from the patients, or responses to erratic behaviour from them.
+
+Task name | Location | Effect | Chance to happen | Signifiers | Extra info
+---|---|---|---|---|---
+Wandering | Set list of possible locations | The patient is not in bed, but somewhere else, and you have to escort them back | 5% | Finding the patient, or seeing the empty bed |
+Broken Cardiogram | NPC's Bed | The cardiogram needs to be fixed before it will work again. | 5% | In the patients room, there will be no beeping noise, but unless the player interacts with the cardiogram, it won't be registered as a task | If the cardiogram isn't working, there will be no alert given for heart attacks, or flatlines
+Heart attacks | NPC's Bed | From the start of the event a timer will be set. After that amount of time, the patient will have a heart attack. If the player doesn't interact with them within 20 seconds, the patient will die. | 100 - patient health * 5 | If the cardiogram is working, it will alert the pager. Alternatively, the player going into the room. | This is the primary method of patients dying. This can also only happen if the patient is in there bed, and succeeding at the check will give the patient 1 health.
+
+**Heart Attack chance to happen**
+The logic behind the heart attack chance to happen is that every one health the patient loses is a 5 percent higher chance the patient will have a heart attack. This is the primary (and currently only) way a patient can die. It also means that at 0 health, there is a 100% chance the patient will have this event trigger, unless they wander, but the player can still save them.
+
+###  State Machine
+For this to be possible, there will need to be a state machine, capable of interfacing with other state machines in the game, specifically the NPC machine, communicating with the santiy meter, and holding these states, as well as picking tasks according to the set chances.
 
 
 ## Interactions
@@ -292,9 +327,57 @@ Escorted | Moving back to their room, moving at the player's walk speed, avoidin
 Abandoned | Standing still in place | The player leaving a specific radius around them while they were being escorted | The player reentering their radius, which sets them back to escort, or the night ends, setting them back to wandering
 In Bed | Lying in bed, doing nothing | The game beginning, or them reaching their bed while being escorted | The wandering event, dying
 Dead | The patient is not interactable, but is still in the bed, limp | Heart attack | None
+### Patient task ideas:
 
+Medicine distribute/fetch meds.
+Give food make sure they eat.
+Play music for them (piano).
+Pray.
 
 ## Demons/ Enemies
+### Trigger events/tasks:
+Beelzebub:
+Beelzebub's event "the feast begins" will center around the glutton trait, making it almost  "eat" away at the players time so that they wont have as much time to look around for key items for the exorcism. 
+
+
+Leviathan:
+Leviathan's tasks "Chalice of Envy-gelism" and "An envious pallet"  will center around its trait of being envious/jealous.  for the two tasks for the first draft the underlaying theme became that it doesn't want you to use the prayer objects since its jealousy makes it very possessive of its own belongings, as well at that it wants what everyone else has.
+
+
+Mammon: 
+For Mammon's tasks "Greedful Harmony" and "It's greed-licious"  are meant to be used as a sort of springboard for further interactions with it, for example in "greedful Harmony" Mammon steals something, this can also be taken as a show of it taking things that others have or use daily, which we can use for other items that the player might need for its exorcism or to take care of the patients. 
+
+_exorcism:_
+_Didn't really come up with to much for this for the first draft, would like to get more input from ND and LD for how to plan these._
+
+** explanation on difference between trigger and event:**
+A task is something that will use the demons personality to have the player do something while a trigger can be something that happens because of a different task. 
+Example on that can be if the active demon is Mammon then if the player buys medicine then it will trigger an aggravated response  which can lead to a aggressive hunt if repeated, other times it can just go straight to a chase.
+
+_**Draft ideas:**_
+_These ideas are just here for discussion no need to implement if they aren't added to the column's bellow._
+
+ND
+
+  
+
+***
+![image](https://github.com/Afronomical/Producing-Games-24/assets/77973316/fc70c816-fc30-4598-81f6-55fa90c97f02)
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/77973316/d2d966ea-38c2-46f5-b314-9c950033b793)
+
+**Suggestion for demon interactions:**
+We can use some of the tasks as a base line task that they all share and behave very similar for it to throw the player a little of which one it might be. example for this is is going to be "feed the needy", "The feast begins", "An envious pallet" and "Its greed-licious ", where they all are centered around each of the demons main personality trait but still will be very similar. 
+
+Further interactions we can look in to where they will act the same would be their angered states and if they have a aggravated state before their angered state we can have them do some actions there that would be similar and some that are very distinct. 
+
+**Notes for each demon:**
+(just to help with understanding for each task/evet as well as guide lines for making new tasks/event)
+Leviathan each trigger task should try to play with its nature of envy/jealousy.
+
+Beelzebub each trigger task should try to play with its nature of glutteny.
+
+mammon each trigger task should try to play with its nature of greed.
 
 ### Possession behaviours
 Gluttony: NPC tries to eat other patients and the player.
