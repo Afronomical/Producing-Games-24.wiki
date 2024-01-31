@@ -21,7 +21,7 @@
 
 ***
 
-## Concept 
+# Concept 
 
 ***
 ### Overview
@@ -37,7 +37,7 @@
 ***
 
 
-## Gameplay Mechanics 
+# Gameplay Mechanics 
 
 ***
 
@@ -54,7 +54,7 @@
 
 ***
 
-## Level Design
+# Level Design
 
 ***
 ### Overview
@@ -93,7 +93,7 @@
 
 ***
 
-## Audio
+# Audio
 
 ***
 ### Overview
@@ -113,7 +113,7 @@
 
 ***
 
-## UI Design
+# UI Design
 
 ***
 
@@ -121,7 +121,7 @@
 
 ***
 
-## Additional Notes
+# Additional Notes
 
 ***
 
