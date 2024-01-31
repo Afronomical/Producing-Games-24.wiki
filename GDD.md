@@ -125,6 +125,23 @@
 ### UI Wireframes
 
 ***
+# Narrative
+
+***
+### Overview
+
+### Player
+
+### Setting
+
+### NPCS
+
+### Demons
+
+### Interactable Lore 
+
+***
+
 
 # Additional Notes
 
