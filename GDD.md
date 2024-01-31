@@ -188,6 +188,97 @@ When passing near a cross or at the event trigger location the cross has a chanc
 
 
 ## Interactions
+### Exorcism items and Info
+Here is some general information on the demons and what sort of equipment would be use in an exorcism and the rituals:
+
+Beelzebub, Mammon, and Leviathan
+
+Exorcisms are ritualistic practices performed in various religious traditions to expel or drive away evil spirits, demons, or malevolent entities. The specific methods and prayers used can vary widely depending on the religious beliefs and traditions of the practitioner. In Christianity, exorcisms are typically associated with the Catholic Church, but other Christian denominations may also perform them. When dealing with specific demonic entities like Beelzebub, Mammon, and Leviathan, practitioners would likely follow established exorcism rituals found in their religious texts or traditions. Here's a general overview based on Christian practices:
+
+> Beelzebub:
+* •	Beelzebub is one of the highest-ranking demons in Christian beliefs.
+* •	An exorcism of this would involve invoking the power of God, would be done with exorcism prayers or Lord’s payers.
+* •	The ritual can use the sign of the cross, holy water, and blessed oil.
+> INSECT RELATED SYMBOLS
+
+> Mammon:
+* •	Mammon is known for the love of money and material wealth.
+* •	The rituals that are done involve the prays that go against greed and temptations of materialism.
+* •	Items that can be used are symbols of wealth like gold or currency symbols.
+> WEALTH AND MATERIALISM SYMBOLS
+
+> Leviathan:
+* •	The demon is associated with the sea and chaos from the biblical traditions.
+* •	Exorcising this demon may contain praying for the restoration of order and casting of chaotic influences.
+* •	The use of items are Symbols of authority, such as crosses or religious artefacts that control over the spiritual realm.
+> SEA-RELATED ELEMENTS AND CHAOS SYMBOLS
+
+> All rituals use the following items as well:
+* •	Holy Water
+* •	Blessed Oil
+* •	Religious Symbols
+* •	Payer Books or Scriptures
+* •	Candles
+* •	Sacramentals
+* •	Incense 
+
+It's important to note that beliefs and practices surrounding exorcisms can vary significantly among different religious traditions. Additionally, not all Christian denominations perform exorcisms, and some may approach spiritual warfare and demonic influence in different ways.
+The effectiveness of an exorcism is believed to come from the spiritual authority of the practitioner, the power of prayer, and the divine intervention sought. The items used are considered tools and symbols within the context of the religious tradition, helping to focus the practitioner's intention and faith.
+ 
+
+***
+
+### Interactable significance Index
+Interactable props will be categorised based on their significance to the game and to the player.
+
+| Significance Index | Name | Description | Example |
+| --- | --- | --- | --- |
+| 5 | Must Have | Props that are used for all demons or to beat the game | Holy Water, Incense |
+| 4 | Demon Specific | Props that are used for specific demons to exercise them | Gold to fight Mammon, Crosses to fight Leviathan |
+| 3 | Patient Specific | Props used on the patients or specific patients before they turn into a demon | Specific medicines |
+| 2 | Puzzles | Props used by the player in puzzles or unlocking new areas of the map to explore | Keys |
+| 1 | Environmental Props | Props the player is able to interact with, but have no significance to the game apart from space filler | Cups, blank paper sheets |
+
+Table showing the how significant each prop is/should be to the overall game.
+
+***
+
+To see what the Significance Index is, go to the Interactable and Props page in the wiki and scroll to the bottom
+
+Everything included in this table is taken from the megasheet: https://ssu-my.sharepoint.com/:x:/g/personal/kostas_dokos_solent_ac_uk/EbQUqOw-yYVAlWL_oE3DaoABaF7zxigm-b7Ps2ZRIUwPqQ?e=BDrt4b
+
+If any changes need to be made that you feel will fit better, please @ me on the Discord, @ Josh Merrin
+
+***
+
+> This will take some time, please allow time for the table to be updated
+
+> Order within each index does not matter, only the index number is the part that is important
+
+| Significance Index No. | Prop Name | Description |
+| --- | --- | --- |
+| 5 | Demon Info Book |  |
+| 5 | Clipboard | Includes quest information for the player |
+| 5 | Holy Water |  |
+| 5 | Blessed Oil |  |
+| 5 | Melted Candles |  |
+| 5 | Hanging Incense |  |
+| 5 | Standard Incense |  |
+|  |  |  |
+| 4 | General Kitchen Appliances | Can be used to excorcise the Mammon demon |
+| 4 | Rosary Beads | Can be used to excorcise the Beelzebub (?) demon |
+|  |  |  |
+| 3 | Medicine Bottle |  |
+| 3 | Syringe |  |
+|  |  |  |
+| 2 | Chalice | Used for one of the puzzles |
+| 2 | General Kitchen Appliances | Used for some puzzles |
+| 2 | Flashlight | Will be used to navigate and complete certain puzzles |
+| 2 | Food Trays | Used for some puzzles |
+|  |  |  |
+| 1 | General Kitchen Appliances | Used for set dressing, while also being able to pick them up |
+|  |  |  |
+| Unknown | Demonic Chalice | Context for the use of this prop is unknown |
 
 ## Friendly NPCS
 
