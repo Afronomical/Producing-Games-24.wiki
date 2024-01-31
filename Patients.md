@@ -12,3 +12,6 @@ Escorted | Moving back to their room, moving at the player walk speed, avoiding 
 Abandonded | Standing still in place | The player leaving a specific radius around them while they were being escorted | The player reentering their radius, which sets them back to escorted, or the night ending, setting them back to wandering
 In Bed | Lying in bed, doing nothing | The game beginning, or them reaching their bed while being escorted | The wandering event, dying
 Dead | The patient is not interactible, but is still in the bed, limp | Heart attack | None
+
+### Patient State System
+For the purposes of this table being implemented, a suitable patient state system needs to be implemented. This system needs to be capable of holding any of the above states and more.
