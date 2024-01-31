@@ -8,7 +8,7 @@ The character is a nun that has been hired by a religious agency (catholic Churc
 
 Gameplay Mechanics 
 
-Player Controls:
+### Player Controls:
 
 Move in a direction- WASD/ Left stick 
 
@@ -50,7 +50,7 @@ There is now a seperate sim page: https://github.com/Afronomical/Producing-Games
 
 # Prototype Requirements
 ### Medicine
-The player has to be able to expend a medicine bottle from their inventory by interacting with a patient, and this has to be flagged by the quest system (which will eventually be put into the checklist). The interaction can only take place if the player has the medicine in their active inventory slot, and will immediatly empty their inventory slot. Their selected slot should stay the same, being the empty slot. There is currently no animation required, but later updates will likely add one. While the player is the one taking the action, and there is no current need for the NPC to respond, ideally there would be a flag launched by the NPC, even though it won't do anything, to prepare for changes that would need to be made later, when the NPC's would need to respond.
+This is now covered by the sim page: https://github.com/Afronomical/Producing-Games-24/wiki/Sim-Elements
 
 ### Hiding
 The player has to be able to hide in certain places. For the prototype, there should be a cupboard somewhere that can be hidden in, but ideally this would be easy to apply to any potential hiding place. There is no current need for animations, but the code needs to allow one being put in later.
