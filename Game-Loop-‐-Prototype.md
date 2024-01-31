@@ -13,5 +13,5 @@ bring to altar and commit exorcism
 Stretch Goals - identification of demon/patient, extended sim mechanics, keys and doors,  
 
 ### Character Stretch Goals
--Torch brightness levels
--Sprint Limit
+- Torch brightness levels
+- Sprint Limit
