@@ -3,6 +3,10 @@
 ## Player
 Simple player sound effects included will be walking, jumping, running, fast breathing when running away from a demon. When the player stops running, there will be a gasping nose as if they are catching their breath.
 
+### Player Sanity
+When a player is delirious, a loud heart thumping sound will play. When the player is deranged, as well as this, fast breathing will also play. On top of the other sounds, when a player is hysterical, the fast breathing will become louder and faster and the heart thumping will be much louder. When the player is in complete madness, the breathing and heart thumping sounds will become deafening to the player, and screaming noises will also play.
+
+
 ### Player Voice Lines
 [placeholder]
 
