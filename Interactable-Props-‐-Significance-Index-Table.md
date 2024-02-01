@@ -26,6 +26,8 @@ If any changes need to be made that you feel will fit better, please @ me on the
 |  |  |  |
 | 4 | General Kitchen Appliances | Can be used to excorcise the Mammon demon |
 | 4 | Rosary Beads | Can be used to excorcise the Beelzebub (?) demon |
+| 4 | Gold Coin | Can be used to go against a demon |
+| 4 | Symbol of Wealth | A symbol of wealth that would be used against a demon |
 |  |  |  |
 | 3 | Medicine Bottle |  |
 | 3 | Syringe |  |
@@ -35,6 +37,8 @@ If any changes need to be made that you feel will fit better, please @ me on the
 | 2 | Flashlight | Will be used to navigate and complete certain puzzles |
 | 2 | Food Trays | Used for some puzzles |
 | 2 | Locker | Able to be hidden inside of |
+| 2 | Medical Cabinet | Able to be hidden inside of |
+| 2 | Hospital Bed | Able to be hidden beneath |
 |  |  |  |
 | 1 | General Kitchen Appliances | Used for set dressing, while also being able to pick them up |
 |  |  |  |
