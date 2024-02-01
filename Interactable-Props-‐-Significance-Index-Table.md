@@ -16,6 +16,7 @@ If any changes need to be made that you feel will fit better, please @ me on the
 
 | Significance Index No. | Prop Name | Description |
 | --- | --- | --- |
+| 5 | Pager | Used by the player to see the time, objectives and patient information |
 | 5 | Demon Info Book |  |
 | 5 | Clipboard | Includes quest information for the player |
 | 5 | Holy Water |  |
