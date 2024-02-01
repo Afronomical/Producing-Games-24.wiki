@@ -28,6 +28,9 @@ When passing near a cross or at the event trigger location the cross has a chanc
 ## Idle events
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9b913603-4caa-4401-8c92-74aa3b2bc168)
 
+### Scratches on Walls
+Scratches will appear on the walls of the room of the possessed patient. We could perhaps put these scratches elsewhere but dull, to introduce environmental storytelling that maybe this kind of this has happened at this nunnery before.
+ 
 ### Exorcism Horror
 While exorcising, audio of faint demonic whispering and screaming will play as 3D audio, to make the exorcism process much more scary. As well as this, some horror visuals of the demon flashing in front of the player at random intervals as minor jump scares and also to indicate the demon becoming "wounded" by the exorcism.
 
