@@ -540,6 +540,7 @@ leaving behind burning hot coal letters
 
 
 ## UI Flowcharts
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/cedc3c14-af89-4a3b-956f-563048b0289d)
 
 ## UI Wireframes
 ###  Potential wireframe ideas
