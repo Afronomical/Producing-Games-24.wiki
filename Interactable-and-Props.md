@@ -56,7 +56,7 @@ Interactable props will be categorised based on their significance to the game a
 
 | Significance Index | Name | Description | Example |
 | --- | --- | --- | --- |
-| 5 | Must Have | Props that are used for all demons or to beat the game | Holy Water, Incense |
+| 5 | Must Have | Props that are used for all demons or by the player | Holy Water, Incense |
 | 4 | Demon Specific | Props that are used for specific demons to exercise them | Gold to fight Mammon, Crosses to fight Leviathan |
 | 3 | Patient Specific | Props used on the patients or specific patients before they turn into a demon | Specific medicines |
 | 2 | Puzzles | Props used by the player in puzzles or unlocking new areas of the map to explore | Keys |
