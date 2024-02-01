@@ -18,6 +18,14 @@ Audio will be needed for interacting with items, such as drinking medicine, hold
 ## Demons
 Demons will make distorted screaming sounds when they are being exorcised. While they are possessing a patient, the player will hear quiet demonic chanting/whispering. This sound will get louder as the night continues and the possession becomes more intense. 
 
+### Mammon
+When in "rage mode", a sound similar to bones breaking will be played.
+
+### Leviathan
+When in "rage mode", a snake hiss sound will play over the top of a quiet sound of a kettle whistle.
+
+### Beelzebub
+When in "rage mode", a sound of buzzing flies will play.
 
 # Music
 
