@@ -34,6 +34,7 @@ Hungry | Kitchen | The patient spawns in the kitchen | 5% | Finding the patient,
 Request medication | NPC's bed | Patient refuses to interact with the player until they are given medication | 5% | Seeing the patient in bed, them asking for stuff | More info in patient table
 Hiding | Random location in hiding table | Patient spawns in hiding spot | 5% | Seeing the patient, seeing the bed | More info in patient table
 
+Patient Table: https://github.com/Afronomical/Producing-Games-24/wiki/Patients#patient-states
 
 ### Heart Attack chance to happen
 The logic behind the heart attack chance to happen is that every one health the patient loses is a 5 percent higher chance the patient will have a heart attack. This is the primary (and currently only) way a patient can die. It also means that at 0 health, there is a 100% chance the patient will have this event trigger, unless they wander, but the player can still save them.
