@@ -32,8 +32,12 @@
 ### Gameplay Loop
 
 1. care for patient - finding and giving medicine
+
 2. hide from demon - after certain amount of time patient goes into rage mode each demon has different behaviour (but not too different) change in display/cue to show that player has left sim mode and entered stealth mode
-3. exorcise demon - find the items that relate to the assigned demon and bring them to the altar and interact into the locations around the altar, interact with the altar to exorcise them.
+
+3. Identify the demon- use clues left from patients and the demon to find out what demon is active. 
+
+4. exorcise demon - find the items that relate to the assigned demon and bring them to the altar and interact into the locations around the altar, interact with the altar to exorcise them.
 
 ### Player Flow  Game Walkthrough 
 Start in the study, Pick up clipboard and the first door opens go through the chapel into the corridor, follow down into basement collect medicine (from random location) and bring to patient and give it to them go back to chapel and collect exorcism item (from random location) bring to altar and commit exorcism
