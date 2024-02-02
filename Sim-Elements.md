@@ -32,6 +32,7 @@ Heart attacks | NPC's Bed | From the start of the event a timer will be set. Aft
 Prayer | Random location in prayer table | The patient goes to pray | 5% | Finding the patient, seeing them not in bed | More in patient table
 Hungry | Kitchen | The patient spawns in the kitchen | 5% | Finding the patient, seeing them not in bed | More in patient table
 Request medication | NPC's bed | Patient refuses to interact with the player until they are given medication | 5% | Seeing the patient in bed, them asking for stuff | More info in patient table
+Hiding | Random location in hiding table | Patient spawns in hiding spot | 5% | Seeing the patient, seeing the bed | More info in patient table
 
 
 ### Heart Attack chance to happen
