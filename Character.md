@@ -1,7 +1,14 @@
 # Character Design
 ***
 ## Backstory (V.Rough, for ND to rework)
-The character is a nun that has been hired by a religious agency (catholic Church) to look after some demon touched patients.
+
+Has grown up a member of the church since they were a child. From a deeply religious family and was groomed into becoming a nun
+Is 26 at the point of the game taking place
+As she has been working to be a nun her whole life, when becoming a nun she was qualified to become a member of the demon exorcists of the local covenant
+Despite having worked to reach this status, it has grown her tired, weary and constantly stressed due to the horrors she has had to work with on a daily basis
+Due to being a member of the church, she has never had any help to deal with the stress and constantly keeps it inside her, leading to her biting her nails and having stretch marks on her hand
+As a woman in the church, was repressed and shamed her whole life growing up, leading to many scars that stayed. The horrors of the demons she exercises often bring up these wounds making the job both mentally and physically draining
+During the 90s, religion started losing its grip on the public and many became disenfranchised with religion, leading many to question the need for nuns and nunneries. This thoughts didn’t pass by and led to them often question their faith
 
 ***
 ## Mechanics
