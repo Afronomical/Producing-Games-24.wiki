@@ -25,10 +25,14 @@ Random tasks are not registered on the checklist until you find a signifier of t
 
 Task name | Location | Effect | Chance to happen | Signifiers | Extra info
 ---|---|---|---|---|---
-Wandering | Set list of possible locations | The patient is not in bed, but somewhere else, and you have to escort them back | 5% | Finding the patient, or seeing the empty bed |
+Wandering | Set list of possible locations | The patient is not in bed, but somewhere else, and you have to escort them back | 5% | Finding the patient, or seeing the empty bed | more info in patient table
 Broken Cardiogram | NPC's Bed | The cardiogram needs to be fixed before it will work again. | 5% | In the patients room, there will be no beeping noise, but unless the player interacts with the cardiogram, it won't be registered as a task | If the cardiogram isn't working, there will be no alert given for heart attacks, or flatlines
-Demon kills|NPC's Bed|when the player gets caught by a demon and or at the beginning of the hours a patient is killed in their bed |100 - patient health * 5|
+Demon kills|NPC's Bed|when the player gets caught by a demon and or at the beginning of the hours a patient is killed in their bed |100 - patient health * 5 |
 Heart attacks | NPC's Bed | From the start of the event a timer will be set. After that amount of time, the patient will have a heart attack. If the player doesn't interact with them within 20 seconds, the patient will die. | 100 - patient health * 5 | If the cardiogram is working, it will alert the pager. Alternatively, the player going into the room. | This is the primary method of patients dying. This can also only happen if the patient is in there bed, and succeeding at the check will give the patient 1 health.
+Prayer | Random location in prayer table | The patient goes to pray | 5% | Finding the patient, seeing them not in bed | More in patient table
+Hungry | Kitchen | The patient spawns in the kitchen | 5% | Finding the patient, seeing them not in bed | More in patient table
+Request medication | NPC's bed | Patient refuses to interact with the player until they are given medication | 5% | Seeing the patient in bed, them asking for stuff | More info in patient table
+
 
 ### Heart Attack chance to happen
 The logic behind the heart attack chance to happen is that every one health the patient loses is a 5 percent higher chance the patient will have a heart attack. This is the primary (and currently only) way a patient can die. It also means that at 0 health, there is a 100% chance the patient will have this event trigger, unless they wander, but the player can still save them.
