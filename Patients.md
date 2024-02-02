@@ -20,7 +20,7 @@ Hiding | The patient is hiding in a random location from a table | Listed in sim
 Hungry | The patient is in the kitchen | Listed in sim | Player interacting with the patient sets them to escorted | Scared
 Request Medication | The patient asks for more medication, and refuses any other interaction | Listed in Sim | Player gives them any medication | Angry
 
-
+Where the chances are listed: https://github.com/Afronomical/Producing-Games-24/wiki/Sim-Elements#random-tasks
 
 ### Patient State System
 For the purposes of this table being implemented, a suitable patient state system needs to be implemented. This system needs to be capable of holding any of the above states and more.
