@@ -24,6 +24,7 @@ If any changes need to be made that you feel will fit better, please @ me on the
 | 5 | Melted Candles |  |
 | 5 | Hanging Incense |  |
 | 5 | Standard Incense |  |
+| 5 | CRT Computer | Will be used to order supplies and for other in-game functions |
 |  |  |  |
 | 4 | General Kitchen Appliances | Can be used to excorcise the Mammon demon |
 | 4 | Rosary Beads | Can be used to excorcise the Beelzebub (?) demon |
