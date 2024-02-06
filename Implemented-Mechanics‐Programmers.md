@@ -24,7 +24,7 @@
 * Main menu is added when starting up the game.
 * Can pause during gameplay.
 
-#A.I
+# A.I
 * Currently there are 2 AI within the game.
 * Each AI have their own states which include; Wandering, escort, abandoned, dead and in bed.
 * AI does wander and enters the escort state when the player interacts with them.
