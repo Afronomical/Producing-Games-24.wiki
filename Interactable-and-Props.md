@@ -52,6 +52,20 @@ The effectiveness of an exorcism is believed to come from the spiritual authorit
 ***
 
 
+Descriptions of all of the different interactable props that will appear in the inventory
+
+| Name | Description |
+| --- | --- |
+| Prop 1 | Description 1 |
+| Prop 2 | Description 2 |
+| Prop 3 | Description 3 |
+| Prop 4 | Description 4 |
+| Prop 5 | Description 5 |
+
+
+***
+
+
 Interactable props will be categorised based on their significance to the game and to the player.
 
 | Significance Index | Name | Description | Example |
