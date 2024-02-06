@@ -4,6 +4,8 @@
 # Player
 * Basic player movement system. Player is able to move in all directions.
 * The player is able to perform a basic jump.
+* The player can crouch with limited/slower movement.
+* The player can sprint.
 * Player camera movement. Player is able to look around.
 * Head bob. As the player moves, the camera starts to sway slightly.
 * The player is equipped with a torch. Can adjust the torch brightness up to 3 levels and disable it.
