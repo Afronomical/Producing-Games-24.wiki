@@ -56,11 +56,29 @@ Descriptions of all of the different interactable props that will appear in the 
 
 | Prop Name | Inventory Description |
 | --- | --- |
-| Prop 1 | Description 1 |
-| Prop 2 | Description 2 |
-| Prop 3 | Description 3 |
-| Prop 4 | Description 4 |
-| Prop 5 | Description 5 |
+| Flashlight | Illuminate an area immediately in front of you |
+| Gold Coin | Used against demons that materialise wealth |
+| Food Tray | Carry multiple objects |
+| Holy Water Container | Used against demons that invoke the power of God |
+| Clipboard | View current objectives |
+| Blessed Oil | Used against demons that invoke the power of God |
+| Melted Candles | Illuminate a small area with dim light. Can also be used in rituals |
+| Incense | Used against demons in rituals |
+| Demon Information Book | A book containing useful information about different types of demons |
+| Medicine Bottle [Empty] | A small bottle to hold certain medicines for patients |
+| Syringe | Used to give patients certain types of medicines |
+| Pager | Used in emergency situations to alert of anything that may be wrong |
+
+
+***
+
+
+Different types of medicine that the patients can take
+
+| Medicine Name | Medicine Description |
+| --- | --- |
+| Medicine 1 | Description 1 |
+| Medicine 2 | Description 2 |
 
 
 ***
