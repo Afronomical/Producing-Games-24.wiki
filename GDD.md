@@ -216,7 +216,7 @@ There are also generic tasks. These are not directily associated with an patient
 ** Location**
 Any task that is set to the NPC's bed requires them to be there. If they have wandered off, you have to bring them back before you can complete the tasks. The negative effects of the task still trigger if the patient isn't there.
 
-** Random Tasks**
+### Random Tasks
 Random tasks are not registered on the checklist until you find a signifier of them, at which point the player will add it to the checklist themselves. These tasks can be requests from the patients, or responses to erratic behaviour from them.
 
 Task name | Location | Effect | Chance to happen | Signifiers | Extra info
