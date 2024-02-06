@@ -21,6 +21,8 @@
 * Hiding has been implemented. The player is able to hide inside objects from demons and can exit from hiding spots. Currently one cupboard is added for the player to hide.
 * Peeking through windows. The player can peek through a window, the camera adjusts the view accordingly and the player can exit this state when interacted with again.
 * The game features support for controller.
+* Main menu is added when starting up the game.
+* Can pause during gameplay.
 
 #A.I
 * Currently there are 2 AI within the game.
