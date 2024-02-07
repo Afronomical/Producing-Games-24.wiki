@@ -96,6 +96,8 @@ Interacting with the world includes:
 
 ## Gameplay mechanics
 
+## Hour Cycle
+
 The game is delineated into specific chunks, refered to in game as "rounds", or "shifts". These rounds and shifts occur on an hourly basis. The shift doesn't take up the entire hour, and only lasts ten minutes both in game time and in our time. The rounds begin at the beginning of the hour, every hour, and are structured like this because wandering the halls for too long risks angering the demon. Each round is divided into a few chunks of gameplay, although the player won't be directly drawn to the seperations between these, although they are likely to notice them.
 
 ## Start Of Shift
