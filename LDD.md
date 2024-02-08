@@ -42,3 +42,7 @@ Balcony
 ##  Study
 
 ##  Hospital Wing
+
+## Crypt
+
+## Storage room
