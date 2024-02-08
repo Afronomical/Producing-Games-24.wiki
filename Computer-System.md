@@ -14,13 +14,21 @@ The camera system will be unlocked from the start of the game. However, certain 
 ***
 
 ### Patient Folder
-Temp
+This tab contains all of the information of patients that are in the nunnery. Information includes:
+* Name
+* Description/Biography
+* Notes about patient needs and requirements
+* Medicine
+
+Each patient will have their own page in the folder. Players can use arrows on the computer program to switch to the next patient and view their information. The best use for this would be before each hour, where the objectives will show what patient needs attention. The player will then have to see who this patient is and find them on the computer and view their information, their specific needs will play a part in healing them and what to avoid when being around them.
 
 ***
+
 ### Store
 Temp
 
 ***
+
 ### Concepts
 Concepts for the computer UI
 
