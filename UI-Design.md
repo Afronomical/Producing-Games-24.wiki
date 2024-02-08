@@ -96,6 +96,9 @@ Final Ui wireframes
 ![settints controls controller](https://github.com/Afronomical/Producing-Games-24/assets/124534860/b69f999c-5103-4546-80a8-724eb380f749)
 ![settings controls keyboard and mouse](https://github.com/Afronomical/Producing-Games-24/assets/124534860/cf5a4cc9-5049-4222-98f8-f807115ca4d9)
 380f749)
+![credits with specifics](https://github.com/Afronomical/Producing-Games-24/assets/124534860/6e9d9cb3-4410-415e-a12b-e115c62d5c29)
+![lose screen w background](https://github.com/Afronomical/Producing-Games-24/assets/124534860/ba04c530-edee-496d-ad4f-4616c4107e5d)
+![win screen with background](https://github.com/Afronomical/Producing-Games-24/assets/124534860/fecdaeea-3d99-4164-88cc-9da4bb922082)
 
 
 
