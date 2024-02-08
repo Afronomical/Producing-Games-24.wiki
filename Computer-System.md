@@ -1,4 +1,8 @@
+> If you feel like there is something worth adding to the computer, please @ me on Discord, @ Josh Merrin
+
 This page will contain information about the computer and its functions in the Study after every hour.
+
+The computer is in the style of a mid-90s home PC, as the setting of the game is set in the 90s. The UI is inspired by Windows 93/95, a simple UI style where the player will easily be able to view and navigate to where they want to go.
 
 ***
 
