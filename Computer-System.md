@@ -1,0 +1,25 @@
+This page will contain information about the computer and its functions in the Study after every hour.
+
+***
+
+### Camera System
+The cameras will be accessible from the computer. Navigating to the 'Security Cameras' tab on the computer will open a program that allows the player to view the cameras around the map.
+
+The camera system will be unlocked from the start of the game. However, certain cameras will go offline at certain points through the hour where the player must fix them in certain puzzles, possibly having to buy items from the store on the computer to complete the puzzles.
+
+***
+
+### Patient Folder
+Temp
+
+***
+### Store
+Temp
+
+***
+### Concepts
+Concepts for the computer UI
+
+![Main Computer UI](https://cdn.discordapp.com/attachments/1199056090160173287/1204957718499041310/Computer_Screen.png?ex=65d69f53&is=65c42a53&hm=b50606b3b6a03897a7e5646a4f7234429cd0f8e6d1f4b72fecab4cf75b3822a5&)
+
+![Store Computer UI](https://cdn.discordapp.com/attachments/1199056090160173287/1204957718964740106/Computer_Screen_Store.png?ex=65d69f53&is=65c42a53&hm=37ae40f9f45b68072bb9c5e841864f7b2f891708162965b53945f5679d0cca43&)
