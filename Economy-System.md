@@ -1,3 +1,4 @@
+# Currency
 ### Currency Symbol
 The currency the player accumulates is the US Dollar ($), as the game is set in the United States. 
 
@@ -6,3 +7,7 @@ After every hour, the player will gain a set amount of money as an "hourly wage"
 
 ### Purchasing Items with Currency
 The player is able to use the currency they accumulate after every hour to purchase items from the store on the computer. See the [Computer System](https://github.com/Afronomical/Producing-Games-24/wiki/Computer-System#store) wiki page for more info.
+
+***
+
+# Store Items
