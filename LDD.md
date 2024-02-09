@@ -55,6 +55,8 @@ This is done by making it a basic and open space so that the player does not fee
 
 ### Blockout
 
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124195875/90fb423f-a6c3-4933-8a36-180ff901b221)
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124195875/7eebd98d-3951-49d3-a095-3b93cafc7e2d)
 
 ##  Hospital Wing
 
