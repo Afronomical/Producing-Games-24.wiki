@@ -43,5 +43,12 @@ If any changes need to be made that you feel will fit better, please @ me on the
 | 2 | Hospital Bed | Able to be hidden beneath |
 |  |  |  |
 | 1 | General Kitchen Appliances | Used for set dressing, while also being able to pick them up |
+| 1 | Hour Glass |  |
+| 1 | Pocket Watch | Functional watch |
+| 1 | Voodoo Doll |  |
+| 1 | Batteries for Torch | Batteries that can be used to power up the torch [2 for fully charged] |
+| 1 | Bloody Paper | Piece of paper with blood patched onto the sides as if it was someone's final letter |
+| 1 | Old Wooden Dice |  |
+| 1 | Kid's Doll |  |
 |  |  |  |
 | Unknown | Demonic Chalice | Context for the use of this prop is unknown |
