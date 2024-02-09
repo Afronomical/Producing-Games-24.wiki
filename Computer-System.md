@@ -25,7 +25,9 @@ Each patient will have their own page in the folder. Players can use arrows on t
 ***
 
 ### Store
-Temp
+The store contains different items that the player can purchase with in game currency (see 'Economy' page on the Wiki for more info) to assist them in completing objectives, curing patients or just general navigation of the map.
+
+Opening the store, players are presented with a list of buttons of different items to purchase. The buttons on the page include the name if the item, along with a description of the item below it and the price of the item. Pressing the button to purchase an item, it will appear in the cart on the right of the UI. This way, players can bulk buy items instead of having to do it one by one. After purchasing an item(s), they will appear on the desk when the player exits the computer.
 
 ***
 
