@@ -31,8 +31,8 @@ If any changes need to be made that you feel will fit better, please @ me on the
 | 4 | Gold Coin | Can be used to go against a demon |
 | 4 | Symbol of Wealth | A symbol of wealth that would be used against a demon |
 |  |  |  |
-| 3 | Medicine Bottle |  |
-| 3 | Syringe |  |
+| 3 | Medicine Bottle | A small bottle to hold certain medicines for patients |
+| 3 | Syringe | Used to give patients certain types of medicines |
 |  |  |  |
 | 2 | Chalice | Used for one of the puzzles |
 | 2 | General Kitchen Appliances | Used for some puzzles |
