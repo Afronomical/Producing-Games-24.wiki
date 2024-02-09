@@ -30,7 +30,7 @@
 * Currently there are 2 AI within the game.
 * Each AI have their own states which include; Wandering, escort, abandoned, dead and in bed.
 * AI does wander and enters the escort state when the player interacts with them.
-* The AI "eyes" turns red (when possessed/dead?)
+* The AI "eyes" turns red (Indicating the dead state)
 
 # Systems
 * State machine system is implemented. Allows the player input to be detected and perform actions and enter different states.
