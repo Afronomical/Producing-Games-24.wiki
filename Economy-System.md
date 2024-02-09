@@ -15,7 +15,7 @@ After every hour, the player will be able to spend their currency in the store w
 
 | Currency ($) | Name | Description |
 | ---- | ---- | ---- |
-| 2 | Batteries | Batteries for the flashlight |
+| 2 | Batteries | Batteries for the flashlight [Requires 2 to fully recharge] |
 | 4 | Pill Bottle [Empty] | A small bottle to hold certain medicines for patients |
 | 6 | Syringe [Empty] | Used to give patients certain types of medicines |
 | | |
