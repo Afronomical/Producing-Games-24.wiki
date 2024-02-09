@@ -38,11 +38,27 @@ Pews
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124195875/a81c48db-76a8-46ac-9cb1-fa748e5288e3)
 Balcony
 
-
 ##  Study
+
+### Floor Plan
+
+The study is a small room that is considered the safe room. It has a few windows, a desk and a bed. 
+The room is only a cube. The main part of the room is the spawn of the player and to end the hour.
+As well the room has the computer. The layout of the room should be simple and comforting. 
+This is done by making it a basic and open space so that the player does not feel claustrophobic and can relax
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124195875/37f51a0a-bcbf-4395-b896-25ef37bcbf0a)
+
+### Mood board
+
+![image](https://github.com/Afronomical/Producing-Games-24/assets/124195875/abc00954-3912-42c5-8a62-ed2bf510bc69)
+
+### Blockout
+
 
 ##  Hospital Wing
 
 ## Crypt
 
 ## Storage room
+
