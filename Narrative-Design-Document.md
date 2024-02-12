@@ -89,6 +89,56 @@ These forms will often feature bright eyes, possibly multiple eyes. Rarely, they
 
 ***
 # Voice Acting and Scripts
+## Player Character - Nun
+
+**When escorting a patient:**
+
+“This way”
+
+“Back to bed”
+
+“Come with me”
+
+**Giving Medicine:**
+
+“That's better”
+
+“Feeling better?”
+
+“That should do for a while”
+
+**Reading a file:**
+
+“What was on here again?”
+
+“I see”
+
+“Interesting”
+
+**Checking camera:**
+
+“Let's see…”
+
+“Let's have a look”
+
+“Just a quick check”
+
+**Finding a ritual item:**
+
+“Aha!”
+
+“Looks like the right one”
+
+“This could be useful”
+
+**Seeing/hearing something:**
+
+“What was that?”
+
+“Should I check that out?”
+
+“Oh no…”
+
 
 ***
 
