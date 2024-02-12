@@ -87,8 +87,11 @@ These forms will often feature bright eyes, possibly multiple eyes. Rarely, they
 # Leviathan - Envy
 
 
+***
+# Voice Acting and Scripts
 
 ***
 
-# Additional information
+
+# Additional Information
 
