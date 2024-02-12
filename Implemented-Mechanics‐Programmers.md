@@ -17,7 +17,7 @@
 
 # Features
 * Key interaction is implemented. The player is able to use key(s) that can both unlock and lock doors.
-* Consumables have been implemented in the game. Currently, these consumables consist of pills that when picked up and consumed, the player can attain certain effects. The effects the player receives depends on the the pill consumed (based on the colour of the pills picked up).  
+* Consumables have been implemented in the game. Currently, these consumables consist of pills that when picked up and consumed, the player can attain certain effects. The effects the player receives depends on the the pill consumed (based on the colour of the pills picked up).
 * CCTV Camera system is implemented. There are a number of CCTV's added within the level and currently one screen to view CCTV footage.
 * Player interaction. The player can pick up items as well as drop them at any time. Only select objects/items are interactable.
 * Inventory system and interface. The player can view what items have been picked up and through this, can drop items acquired.
