@@ -9,7 +9,6 @@ Due to being a member of the church, she has never had any help to deal with the
 
 # Setting and Visual Storytelling
 The game takes place in an old nunnery made in the 15th century that has been popular with the local populace since it was first open. It is also one of the few nunneries in the country that has a specialist demon exorcism ward where the most vulnerable patients of the church are kept to be looked after by specialists. While having a high number of nuns in the covenant, (playable character) is the only member that is allowed to work at night due to the danger that the demons possess. Due to this, most doors in the nunnery are kept locked tightly so that all the covenant members of the nunnery are safe from the demons while they roam. Doors that are left locked at night have handles coated in holy water as well as having sage burnt by the door as a double measure for keeping the demons away. These do not, however, work for preventing patients from being possessed, as they are too weak to hold off the demons and must therefore be looked after vigilantly.
-NPCs
 
 ***
 
