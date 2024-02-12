@@ -16,13 +16,14 @@
 -
 
 # Features
-* Key interaction is implemented. The player is able to use key(s) that can both unlock and lock doors.
+* Key interaction is implemented. The player is able to use key(s) that can both unlock and lock doors, provided the correct key is being used.
 * Consumables have been implemented in the game. Currently, these consumables consist of pills that when picked up and consumed, the player can attain certain effects. The effects the player receives depends on the the pill consumed (based on the colour of the pills picked up).
-* CCTV Camera system is implemented. There are a number of CCTV's added within the level and currently one screen to view CCTV footage.
+* CCTV Camera system is implemented. There are a number of CCTV's added within the level and currently one screen to view CCTV footage which is located in the main/beginning room.
 * Player interaction. The player can pick up items as well as drop them at any time. Only select objects/items are interactable.
 * Inventory system and interface. The player can view what items have been picked up and through this, can drop items acquired.
-* Hourly task system. Using the tab key, the player can view the current time of day and see their tasks. Currently only medicine and injection is added.
-* Hiding has been implemented. The player is able to hide inside objects from demons and can exit from hiding spots. Currently one cupboard is added for the player to hide.
+* Hourly task system. Using the tab key, the player can view the current time of day.
+* A list of task is implemented Using the 'T' key. The player can view a checklist of current available tasks. Currently only medicine and injection is added.
+* Hiding has been implemented. The player is able to hide inside objects from demons and can exit from hiding spots. Currently, cupboards are added for the player to hide.
 * Peeking through windows. The player can peek through a window, the camera adjusts the view accordingly and the player can exit this state when interacted with again.
 * The game features support for controller.
 * Main menu is added when starting up the game.
