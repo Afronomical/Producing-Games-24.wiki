@@ -44,10 +44,13 @@ Universal signs will appear through all hours. Signs for two demons will appear 
 All possessed patients will:
 Act hostile towards the player
 Move their body unnaturally
+
 Mammon and Leviathan will both:
 Attempt to steal objects in the church
+
 Mammon and Beelzebub will both:
 Ask the player for more food/medicine
+
 Beelzebub and Leviathan will both:
 Initially refuse help when it is offered to them
 
