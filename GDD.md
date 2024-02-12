@@ -667,6 +667,43 @@ leaving behind burning hot coal letters
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/e6fca6e6-861a-49f8-abae-e30c4fe96c91)
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124534860/9bda29ea-74c0-4847-ad7e-a4ef95b7af7a)
 
+### Final wireframe UI
+
+Title screen 
+
+![title screen with background](https://github.com/Afronomical/Producing-Games-24/assets/124534860/7f3d8348-e943-4ec3-a3ad-dd0b8cf21350)
+
+Save screen
+
+![Save screen w background](https://github.com/Afronomical/Producing-Games-24/assets/124534860/1f64c61d-41ca-41f3-bff0-6f2b79d497d5)
+
+Loading
+
+![loading screen with specifics](https://github.com/Afronomical/Producing-Games-24/assets/124534860/c149ce2a-c752-406a-90f4-cc543ea5aa34)
+
+Pause 
+
+![pause screen](https://github.com/Afronomical/Producing-Games-24/assets/124534860/60826e1e-c60a-4334-bd83-e72e63204277)
+
+Settings
+
+![settings video screen](https://github.com/Afronomical/Producing-Games-24/assets/124534860/d9fccf2c-65e1-4e3e-ab17-d4ae7aebb9d3)
+![settings accessability](https://github.com/Afronomical/Producing-Games-24/assets/124534860/0a27636b-8d8c-4c7a-85a4-e6e197db382c)
+![audio tab settings](https://github.com/Afronomical/Producing-Games-24/assets/124534860/6e5bf4fa-db99-467f-ae00-5e77f50d3356)
+![settints controls controller](https://github.com/Afronomical/Producing-Games-24/assets/124534860/b69f999c-5103-4546-80a8-724eb380f749)
+![settings controls keyboard and mouse](https://github.com/Afronomical/Producing-Games-24/assets/124534860/cf5a4cc9-5049-4222-98f8-f807115ca4d9)
+
+Credits 
+
+![credits with specifics](https://github.com/Afronomical/Producing-Games-24/assets/124534860/6e9d9cb3-4410-415e-a12b-e115c62d5c29)
+
+Lose screen 
+
+![lose screen w background](https://github.com/Afronomical/Producing-Games-24/assets/124534860/ba04c530-edee-496d-ad4f-4616c4107e5d)
+
+Win screen
+
+![win screen with background](https://github.com/Afronomical/Producing-Games-24/assets/124534860/fecdaeea-3d99-4164-88cc-9da4bb922082)
 
 ***
 # Narrative
