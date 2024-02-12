@@ -1,6 +1,6 @@
 # Currency
 ### Currency Symbol
-The currency the player accumulates is the US Dollar ($), as the game is set in the United States. 
+The currency the player accumulates is the Euro (€), as the game is set in Spain. 
 
 ### Earning Currency
 After every hour, the player will gain a set amount of money as an "hourly wage" that they can use at the shop in the computer at the study. The amount of money the player receives will not scale after each hour, but will be set as to give the player a choice between what items to buy early game or late game. After every hour, the player will gain $8 in currency, where they can use it in the shop on the computer.
@@ -13,7 +13,7 @@ The player is able to use the currency they accumulate after every hour to purch
 # Store Items
 After every hour, the player will be able to spend their currency in the store which is on the computer. Following items include:
 
-| Currency ($) | Name | Description |
+| Currency (€) | Name | Description |
 | ---- | ---- | ---- |
 | 2 | Batteries | Batteries for the flashlight [Requires 2 to fully recharge] |
 | 4 | Pill Bottle [Empty] | A small bottle to hold certain medicines for patients |
