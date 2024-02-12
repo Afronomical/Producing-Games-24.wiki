@@ -3,7 +3,7 @@
 The currency the player accumulates is the Euro (€), as the game is set in Spain. 
 
 ### Earning Currency
-After every hour, the player will gain a set amount of money as an "hourly wage" that they can use at the shop in the computer at the study. The amount of money the player receives will not scale after each hour, but will be set as to give the player a choice between what items to buy early game or late game. After every hour, the player will gain $8 in currency, where they can use it in the shop on the computer.
+After every hour, the player will gain a set amount of money as an "hourly wage" that they can use at the shop in the computer at the study. The amount of money the player receives will not scale after each hour, but will be set as to give the player a choice between what items to buy early game or late game. After every hour, the player will gain €8 in currency, where they can use it in the shop on the computer.
 
 ### Purchasing Items with Currency
 The player is able to use the currency they accumulate after every hour to purchase items from the store on the computer. See the [Computer System](https://github.com/Afronomical/Producing-Games-24/wiki/Computer-System#store) wiki page for more info.
