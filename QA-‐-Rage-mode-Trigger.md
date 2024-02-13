@@ -66,7 +66,7 @@
 
 ### Wandering
 * The imp will have a player location check 
-* If player is in the underground crypt - Imp will go downstairs - Imp will be in wondering state until seen player (check imp state flow chart**) 
+* If player is in the underground crypt - Imp will go downstairs - Imp will be in wandering state until seen player (check imp state flow chart**) 
 * if player is in hospital wing/main hall - Imp will have patrol points throughout the hospital wing and main hall in wandering state
 
 ### Chasing 
