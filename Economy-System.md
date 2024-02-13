@@ -19,6 +19,6 @@ After every hour, the player will be able to spend their currency in the store w
 | 1000 | Pill Bottle | A small bottle to hold certain medicines for patients and give them pills |
 | 1000 | Syringe | Used to give patients certain types of medicines through an injection |
 | | |
+| 2000 | Blessed Oil Container | Used against demons that invoke the power of God |
 | 2250 | Gold Coins | Used against demons that materialise wealth |
 | 2250 | Holy Water Container | Used against demons that invoke the power of God |
-| 2000 | Blessed Oil Container | Used against demons that invoke the power of God |
