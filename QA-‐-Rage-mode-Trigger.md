@@ -18,7 +18,6 @@
 * Half way though hour check has rage mode happened/happening?
 * If no- rage mode chance = 20% - check sanity - If sanity is 100-80 + 5% (see sanity table on wiki for all numbers*)
 * If Currently active - rage mode = 0%
-* If Happened previous round - rage mode = sanity%
 * Hour 2 ends
 
 ### Hour 3 starts 
