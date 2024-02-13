@@ -75,5 +75,7 @@
 * If player is out of imp FOV for 20 seconds imp will lose tracking of player and go back to patrolling.
 * if player hides the imp will lose tracking and go back to patrolling  
 
+## Asterisk
+
 * *https://github.com/Afronomical/Producing-Games-24/wiki/Demon-Rage-Mode-and-Sanity-System
 * ** https://github.com/Afronomical/Producing-Games-24/wiki/Demon-behavior
