@@ -1,0 +1,6 @@
+| Abilities | Strengths | Weaknesses |
+| ---- | ---- | ---- |
+| Shadow Walk: The Shadow Stalker can traverse through shadows, moving swiftly and silently to stalk the player from the darkness.| Stealth: The Shadow Stalker is exceptionally stealthy, able to move without making a sound and blend seamlessly with its surroundings. | Light: The Shadow Stalker is weakened by sources of light, which dispel the darkness and diminish its power. |
+| Fear Aura: It emits an aura of fear and dread, causing the player's sanity to waver and their senses to become distorted.| Adaptability: The Shadow Stalker can adapt to different environments, using the darkness to its advantage and exploiting the player's fear of the unknown. | Exorcism: Certain rituals or items imbued with holy power can banish the Shadow Stalker temporarily, providing the player with a brief respite from its relentless pursuit | 
+| Ambush: The Shadow Stalker can materialize from any shadowy corner or a darkened corner, launching surprise attacks on the player when they least expect it.| |  |
+| Vanish: It can disappear into the shadows, disappearing and reappearing elsewhere to evade detection. |  | |
