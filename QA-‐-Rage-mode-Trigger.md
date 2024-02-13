@@ -39,16 +39,16 @@
 
 ### Hour 5 starts
 * Rage mode = sanity%
-* Half way though hour check has rage mode happened/happening?
+* Half way though hour check has rage mode happening?
 * If Currently active - rage mode = 0%
-* If Happened previous round - rage mode = sanity%
+* If no - rage mode = sanity%
 * Hour 5 ends
 
 ### Hour 6 starts
 * Rage mode = sanity%
-* Half way though hour check has rage mode happened/happening?
+* Half way though hour check has rage mode happening?
 * If Currently active - rage mode = 0%
-* If Happened previous round - rage mode = sanity%
+* If no - rage mode  = sanity%
 * Hour 6 ends
 
 ### Hour 7 starts.
