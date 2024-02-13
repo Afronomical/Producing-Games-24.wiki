@@ -15,10 +15,10 @@ After every hour, the player will be able to spend their currency in the store w
 
 | Currency (₧) | Name | Description |
 | ---- | ---- | ---- |
-| TBD | Batteries | Batteries for the flashlight [Requires 2 to fully recharge] |
-| TBD | Pill Bottle | A small bottle to hold certain medicines for patients and give them pills |
-| TBD | Syringe | Used to give patients certain types of medicines through an injection |
+| 150 | Batteries | Batteries for the flashlight [Requires 2 to fully recharge] |
+| 1000 | Pill Bottle | A small bottle to hold certain medicines for patients and give them pills |
+| 1000 | Syringe | Used to give patients certain types of medicines through an injection |
 | | |
-| TBD | Gold Coins | Used against demons that materialise wealth |
-| TBD | Holy Water Container | Used against demons that invoke the power of God |
-| TBD | Blessed Oil Container | Used against demons that invoke the power of God |
+| 2250 | Gold Coins | Used against demons that materialise wealth |
+| 2250 | Holy Water Container | Used against demons that invoke the power of God |
+| 2000 | Blessed Oil Container | Used against demons that invoke the power of God |
