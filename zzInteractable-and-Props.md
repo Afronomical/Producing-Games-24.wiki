@@ -98,13 +98,33 @@ Interactable props will be categorised based on their significance to the game a
 ***
 
 
+End the game after the exorcism is completed.
+1.       Players should be able to place any item into the exorcism regardless of succeeding or failing.
+2.       When it fails, this should not activate any new scene yet.
+3.       If completed correctly for the demon, this should end the game with a screen confirming this and going back to the menu (Main game loop done, UI will be made by others).
+
+Consuming noise.
+1.       When the player has used an item, there needs to be an audio que for when this happens (The generic sound will be implemented from the design team)
+
+Throwing holy water.
+1.       Have the player be able to throw the holy water in the direction they are facing.
+
+Holy water, to indicate which one is possessed by a demon.
+1.       Have a station outside the patients’ door where the holy water can be place (Could also be the floor if no station has been made)
+2.       The holy water then needs to be able to leave the player's inventory to be placed into this new slot next to the patient’s door.
+3.       When a rage mode activates, the holy water outside the patient that has the demon possessing them should fall over or smash.
+
+Randomising the items that are for the effects the player consumes.
+1.       Each time the game loads, the items that give the effects should be rotated in their own cycle, so it is never the same for each game.
+2.       The effects the items give will not be a set property, so getting the same effect as a previous item should be possible.
+3.       There will be many of these items dotted around the map, designers will do the placements.
+
+
+***
+
+
+
 Any questions with this page, please message me or @ me on discord "Sam Nuttall"
 
-Interactable Props:
 
-
-
-
-
-Standard Props:
 
