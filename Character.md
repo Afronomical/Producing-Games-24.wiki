@@ -22,6 +22,7 @@ During the 90s, religion started losing its grip on the public and many became d
 | Crouch | L Ctrl |  | B/◯ |
 | Interact | E |  | A/X |
 | Use Item | LMB |  | Y/△ |
+| Drop Item | G [item in hand] | | A/X [item in hand] |
 | Flashlight | RMB |  | X/▢ |
 | Hotbar | Mouse Scroll |  | LB/RB / L1/R1 |
 | Pager | Q [Hold] |  | LT/L2 [Hold] |
