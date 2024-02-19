@@ -21,21 +21,20 @@ Gameplay Mechanics
 
 **Look Around** - Mouse / Right Stick
 
-**Toggle between inventory slots** - Mouse Wheel /Numpad / Top Bumpers
+**Toggle between inventory slots** - Mouse Wheel / Numpad / Top Bumpers
 
-**Crouch** - Ctrl / L3
+**Crouch** - Ctrl / B
 - Makes you less visible, and move quieter, but much slower
 
-**Sprint** - Shift / R3
+**Sprint** - Shift / L3
 - Makes you move faster, but you make much more noise, and the sprint time is low. (Plus, this could upset patients that see or hear you, leading to more volatile behaviour?)
-
-**Jump** - Space / Y Button
-- Not certain it is needed? Very low priority for now.
 
 **Interact With World** - E key / A button
 
 **Flashlight** -  F Key / X button
-- Cycles through diffferent brightnesses
+- Cycles through different brightness's
+
+**Pager/Clipboard cycle** - Q key / 
 
 
 ### Inventory system
