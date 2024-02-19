@@ -62,9 +62,26 @@ Stretch Goals - identification of demon/patient, extended sim mechanics, keys an
 
 | Control | Keyboard Keybind | Alt Keyboard Keybind | Controller Keybind [XB/PS] |
 | ---- | ---- | ---- | ---- |
-| Move |  |  |  |
-| Move |  |  |  |
-| Move |  |  |  |
+| Move | WASD | Arrow Keys | Left Stick |
+| Look | Mouse |  | Right Stick |
+| Sprint | L Shift |  | LSB/L3 |
+| Crouch | L Ctrl |  | B/◯ |
+| Interact | E |  | A/X |
+| Use Item | LMB |  | Y/△ |
+| Flashlight | RMB |  | X/▢ |
+| Hotbar | Mouse Scroll |  | LB/RB / L1/R1 |
+| Pager | Q [Hold] |  | LT/L2 [Hold] |
+| Clipboard | F [Hold] |  | RT/R2 [Hold] |
+| Clipboard Page | Mouse Scroll [when clipboard active] |  | D-Pad Left/Right |
+| Pause | Esc |  | Start/Options [Right Centre] |
+
+### UI Controls:
+
+| Control | Keyboard Keybind | Alt Keyboard Keybind | Controller Keybind [XB/PS] |
+| ---- | ---- | ---- | ---- |
+| Move in UI | Mouse |  | Left Stick |
+| Accept | LMB | Enter | A/X |
+| Back | Backspace | Tab | B/◯ |
 
 Interacting with the world includes:
 
