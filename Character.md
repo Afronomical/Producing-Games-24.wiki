@@ -27,7 +27,7 @@ During the 90s, religion started losing its grip on the public and many became d
 | Pager | Q [Hold] |  | LT/L2 [Hold] |
 | Clipboard | F [Hold] |  | RT/R2 [Hold] |
 | Clipboard Page | Mouse Scroll [when clipboard active] |  | D-Pad Left/Right |
-| Pause | Esc |  | Start/Options [Right Center] |
+| Pause | Esc |  | Start/Options [Right Centre] |
 
 ### UI Controls:
 
