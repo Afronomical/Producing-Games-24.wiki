@@ -60,30 +60,11 @@ Stretch Goals - identification of demon/patient, extended sim mechanics, keys an
 ## Control Scheme
 ### Player Controls:
 
-Move in a direction- WASD/ Left stick
-
-Look Around- Mouse/ Right Stick
-
-Toggle between inventory slots- Mouse Wheel/Numpad/Top Bumpers
-
-Crouch- Ctrl/ L3
-
-* Makes you less visible, and move quieter, but much slower
-
-Sprint- Shift/ R3
-
-* Makes you move faster, but you make much more noise, and the sprint time is low. (Plus, this could upset patients that see or hear you, leading to more volatile behaviour?)
-
-Jump- Space/ Y Button
-
-Not certain it is needed? Very low priority for now.
-Inventory system A toggle bar of several slots the player can toggle through to pick up and use. These objects can be interacted with by toggling over to the desired item before interacting with the left click/interact button
-
-* The current size of the inventory is unknown, as it will depend on what the nurse sim and exorcism requires, so any implemented inventory needs to be flexible in size for now.
-
-Interact With World: E key / A button
-
-Flashlight- toggle on and off F Key/ X button
+| Control | Keyboard Keybind | Alt Keyboard Keybind | Controller Keybind [XB/PS] |
+| ---- | ---- | ---- | ---- |
+| Move |  |  |  |
+| Move |  |  |  |
+| Move |  |  |  |
 
 Interacting with the world includes:
 
