@@ -12,30 +12,30 @@ During the 90s, religion started losing its grip on the public and many became d
 
 ***
 ## Mechanics
-
-Gameplay Mechanics 
-
 ### Player Controls:
 
-**Move in a direction** - WASD / Left stick 
+| Control | Keyboard Keybind | Alt Keyboard Keybind | Controller Keybind [XB/PS] |
+| ---- | ---- | ---- | ---- |
+| Move | WASD | Arrow Keys | Left Stick |
+| Look | Mouse |  | Right Stick |
+| Sprint | L Shift |  | LSB/L3 |
+| Crouch | L Ctrl |  | B/◯ |
+| Interact | E |  | A/X |
+| Use Item | LMB |  | Y/△ |
+| Pager | Q [Hold] |  | LT/L2 [Hold] |
+| Clipboard | F [Hold] |  | RT/R2 [Hold] |
+| Clipboard Page | Mouse Scroll [when clipboard active] |  | D-Pad Left/Right |
+| Hotbar UI | Mouse Scroll |  | LB/RB / L1/R1 |
+| Pause | Esc |  | Special Center Right |
+| Flashlight | RMB |  | X/▢ |
 
-**Look Around** - Mouse / Right Stick
+### UI Controls:
 
-**Toggle between inventory slots** - Mouse Wheel / Numpad / Top Bumpers
-
-**Crouch** - Ctrl / B
-- Makes you less visible, and move quieter, but much slower
-
-**Sprint** - Shift / L3
-- Makes you move faster, but you make much more noise, and the sprint time is low. (Plus, this could upset patients that see or hear you, leading to more volatile behaviour?)
-
-**Interact With World** - E key / A button
-
-**Flashlight** -  F Key / X button
-- Cycles through different brightness's
-
-**Pager/Clipboard cycle** - Q key / 
-
+| Control | Keyboard Keybind | Alt Keyboard Keybind | Controller Keybind [XB/PS] |
+| ---- | ---- | ---- | ---- |
+| Move in UI | Mouse |  | Left Stick |
+| Accept | LMB | Enter | A/X |
+| Back | Backspace | Tab | B/◯ |
 
 ### Inventory system
 
