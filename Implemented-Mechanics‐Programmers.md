@@ -1,5 +1,5 @@
 # Current Implemented Mechanics
-**(Updated to Week 4 Prototype)**
+**(Updated to Week 5 Prototype)**
 
 # Player
 * Basic player movement system. Player is able to move in all directions.
