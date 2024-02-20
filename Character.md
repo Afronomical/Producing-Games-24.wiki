@@ -37,6 +37,7 @@ During the 90s, religion started losing its grip on the public and many became d
 | Move in UI | Mouse |  | Left Stick |
 | Accept | LMB | Enter | A/X |
 | Back | Backspace | Tab | B/◯ |
+| Change Camera | Mouse Scroll | | D-Pad Left/Right |
 
 ### Inventory system
 
