@@ -20,8 +20,8 @@ During the 90s, religion started losing its grip on the public and many became d
 | Look | Mouse |  | Right Stick |
 | Sprint | L Shift |  | LSB/L3 |
 | Crouch | L Ctrl |  | B/◯ |
-| Interact | E |  | A/X |
-| Use Item | LMB |  | Y/△ |
+| Interact | LMB |  | A/X |
+| Use Item | E |  | Y/△ |
 | Drop Item | G [item in hand] | | A/X [item in hand] |
 | Flashlight | RMB |  | X/▢ |
 | Hotbar | Mouse Scroll |  | LB/RB / L1/R1 |
