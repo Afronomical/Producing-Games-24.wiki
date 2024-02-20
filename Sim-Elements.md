@@ -34,9 +34,11 @@ Hungry | Kitchen | The patient spawns in the kitchen | 5% | Finding the patient,
 Request medication | NPC's bed | Patient refuses to interact with the player until they are given medication | 5% | Seeing the patient in bed, them asking for stuff | More info in patient table
 Hiding | Random location in hiding table | Patient spawns in hiding spot | 5% | Seeing the patient, seeing the bed | More info in patient table
 
+Patient Table: https://github.com/Afronomical/Producing-Games-24/wiki/Patients#patient-states
+
 
 **Player Tasks**
-There are also some player tasks that need to be completed. These will show up on the clipboard, on a seperate page to any of the patients. These don't directly affect the patient on failure, but have a larger effect on sanity, and could be intergrated into other systems, potentially being used for horror events, or by the demon abilities. The player should have 1 per round.
+There are also some player tasks that need to be completed. These will show up on the clipboard, on a seperate page to any of the patients. These don't generally affect the patient on failure, but have a larger effect on sanity, and could be intergrated into other systems, potentially being used for horror events, or by the demon abilities. The player has a 75% chance of having one of these tasks, and will have at most one of them.
 
 Task name | Location | Effect | Chance To Happen | Cost of Failure | Reward For Success | Extra info
 ---|---|---|---|---|---|---
@@ -44,8 +46,8 @@ Pray | Altar | You have to pray for 5 seconds at the altar | 30% | -2 sanity | +
 Clean | Set table of locations | You have to wipe down a specific area from a random table, which takes 5 seconds to complete | 20% | -4 sanity | +6 sanity | The player is told the location of the cleaning
 Check Fuse | The basement | You have to go an interact with the fuse box in the basement | 10% | If this is failed, it doubles the chance of the demon triggering a full blackout, until this task is succeeded. | If this task has already been failed, it resets the chance of the demon triggering a blackout to normal, otherwise, gives +8 sanity | Requires the demon to be capable of triggering a full blackout
 Check Water | Basement | You have to interact with some pipes in the basement | 30% | -4 sanity, each patient loses 1 health | + 2 sanity | This is primarily to give more purpose to the basement
+Set clock | On the top floor of the church room | The clock will be ticking irregularly, and interacting with it will make it stop | 30% | -4 sanity | +2 sanity | Requires a clock asset, could fall out of scope with the artists. Any alternative reason to use this area with the tasks would be welcome.
 
-Patient Table: https://github.com/Afronomical/Producing-Games-24/wiki/Patients#patient-states
 
 ### Heart Attack chance to happen
 The logic behind the heart attack chance to happen is that every one health the patient loses is a 5 percent higher chance the patient will have a heart attack. This is the primary (and currently only) way a patient can die. It also means that at 0 health, there is a 100% chance the patient will have this event trigger, unless they wander, but the player can still save them.
