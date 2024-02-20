@@ -42,11 +42,11 @@ There are also some player tasks that need to be completed. These will show up o
 
 Task name | Location | Effect | Chance To Happen | Cost of Failure | Reward For Success | Extra info
 ---|---|---|---|---|---|---
-Pray | Altar | You have to pray for 5 seconds at the altar | 30% | -2 sanity | +4 additional sanity |
+Pray | Altar | You have to pray for 5 seconds at the altar | 25% | -2 sanity | +4 additional sanity |
 Clean | Set table of locations | You have to wipe down a specific area from a random table, which takes 5 seconds to complete | 20% | -4 sanity | +6 sanity | The player is told the location of the cleaning
 Check Fuse | The basement | You have to go an interact with the fuse box in the basement | 10% | If this is failed, it doubles the chance of the demon triggering a full blackout, until this task is succeeded. | If this task has already been failed, it resets the chance of the demon triggering a blackout to normal, otherwise, gives +8 sanity | Requires the demon to be capable of triggering a full blackout
-Check Water | Basement | You have to interact with some pipes in the basement | 30% | -4 sanity, each patient loses 1 health | + 2 sanity | This is primarily to give more purpose to the basement
-Set clock | On the top floor of the church room | The clock will be ticking irregularly, and interacting with it will make it stop | 30% | -4 sanity | +2 sanity | Requires a clock asset, could fall out of scope with the artists. Any alternative reason to use this area with the tasks would be welcome.
+Check Water | Basement | You have to interact with some pipes in the basement | 25% | -4 sanity, each patient loses 1 health | + 2 sanity | This is primarily to give more purpose to the basement
+Set clock | On the top floor of the church room | The clock will be ticking irregularly, and interacting with it will make it stop | 20% | -4 sanity | +2 sanity | Requires a clock asset, could fall out of scope with the artists. Any alternative reason to use this area with the tasks would be welcome.
 
 
 ### Heart Attack chance to happen
