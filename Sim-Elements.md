@@ -37,7 +37,7 @@ Hiding | Random location in hiding table | Patient spawns in hiding spot | 5% | 
 Patient Table: https://github.com/Afronomical/Producing-Games-24/wiki/Patients#patient-states
 
 
-**Player Tasks**
+# Player Tasks
 There are also some player tasks that need to be completed. These will show up on the clipboard, on a seperate page to any of the patients. These don't generally affect the patient on failure, but have a larger effect on sanity, and could be intergrated into other systems, potentially being used for horror events, or by the demon abilities. The player has a 75% chance of having one of these tasks, and will have at most one of them.
 
 Task name | Location | Effect | Chance To Happen | Cost of Failure | Reward For Success | Extra info
