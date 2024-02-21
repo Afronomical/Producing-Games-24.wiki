@@ -105,18 +105,34 @@ End the game after the exorcism is completed.
 2.       When it fails, this should not activate any new scene yet.
 3.       If completed correctly for the demon, this should end the game with a screen confirming this and going back to the menu (Main game loop done, UI will be made by others).
 
+
+***
+
+
 Consuming noise.
 1.       When the player has used an item, there needs to be an audio que for when this happens (The generic sound will be implemented from the design team)
 
+
+***
+
+
 Throwing holy water.
 1.       Have the player be able to throw the holy water in the direction they are facing.
+
+
+***
+
 
 Holy water, to indicate which one is possessed by a demon.
 1.       Have a station outside the patients’ door where the holy water can be place (Could also be the floor if no station has been made)
 2.       The holy water then needs to be able to leave the player's inventory to be placed into this new slot next to the patient’s door.
 3.       When a rage mode activates, the holy water outside the patient that has the demon possessing them should fall over or smash.
 
-Randomising the items that are for the effects the player consumes.
+
+***
+
+
+Randomizing the items that are for the effects the player consumes.
 1.       Each time the game loads, the items that give the effects should be rotated in their own cycle, so it is never the same for each game.
 2.       The effects the items give will not be a set property, so getting the same effect as a previous item should be possible.
 3.       There will be many of these items dotted around the map, designers will do the placements.
@@ -125,6 +141,25 @@ Randomising the items that are for the effects the player consumes.
 ***
 
 
+What should be an extra effect that can balance:
+1.	Speed Up: While the character has the speed increased to run away from any danger, the players camera could vibrate a ridiculous amount to unstable the player while they navigate around the map.
+Speed of the character – Should be 1.2x faster than the normal running speed.
+How long the speed up lasts – For 5 seconds.
+How fast the vibration should be – enough to distort the vision for the player, but slow enough for them to still make out objects.
+How long the vibration lasts – For 7 seconds.
+
+2.	Slow Down: While in a slower state, a little bit of help for the player could be to brighten up the screen a little to see if there is anything they have missed was around the player.
+How much does it slow the player down by? 1.5x slower than the normal walk.
+How long the slow down lasts – For 7 seconds.
+How long the screen brightness should be – For 7 seconds.
+
+3.	Stop Movement is this can literally get you killed instantly; we will also slow down the movement of the demon for this to give some chance of getting away.
+How long should the character be stopped – For 7 seconds.
+How long is the demon slowed down – For 9 seconds.
+
+4.      End rage. This stops the current event of a rage that has recently started.
+
+5.      Dimming the light: The light the player can see will be completely dimmed for a few seconds.
 
 Any questions with this page, please message me or @ me on discord "Sam Nuttall"
 
