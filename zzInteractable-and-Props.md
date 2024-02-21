@@ -161,6 +161,18 @@ How long is the demon slowed down – For 9 seconds.
 
 5.      Dimming the light: The light the player can see will be completely dimmed for a few seconds.
 
+
+***
+
+
+Jug for the holy water:
+
+1. Make the station for the holy water.
+2. Have a new item that will be a standard water jug the player will be able to refill.
+3. When used on the water stand, decreases how much water is in the water stand.
+4. Then when the jug has been filled, they will be able to throw the water on the demon to make it run away for about 2 seconds.
+5. Have this alter refresh the amount of water it has every time the player goes to the next round.
+
 Any questions with this page, please message me or @ me on discord "Sam Nuttall"
 
 
