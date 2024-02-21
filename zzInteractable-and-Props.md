@@ -173,6 +173,18 @@ Jug for the holy water:
 4. Then when the jug has been filled, they will be able to throw the water on the demon to make it run away for about 2 seconds.
 5. Have this alter refresh the amount of water it has every time the player goes to the next round.
 
+
+***
+
+
+Die idea:
+A new item being a singular die that the player would be able to use, this die would be a last-minute ditch that the player can make when being chased to either be able to escape or not.
+1.	A roll between 1-3:
+Changes the screen red, heartbeat plays, nearly slows down player to a stop.
+2.	A roll between 4-6:
+Ends chance, light flash of the screen to symbols they are safe.
+
+
 Any questions with this page, please message me or @ me on discord "Sam Nuttall"
 
 
