@@ -182,7 +182,7 @@ A new item being a singular die that the player would be able to use, this die w
 1.	A roll between 1-3:
 Changes the screen red, heartbeat plays, nearly slows down player to a stop.
 2.	A roll between 4-6:
-Ends chance, light flash of the screen to symbols they are safe.
+Ends the current chase by teleporting the demon to a random location on the map, light flash of the screen to symbols they are safe.
 
 
 Any questions with this page, please message me or @ me on discord "Sam Nuttall"
