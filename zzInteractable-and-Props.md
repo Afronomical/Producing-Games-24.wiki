@@ -68,6 +68,8 @@ Descriptions of all of the different interactable props that will appear in the 
 | Medicine Bottle [Empty] | A small bottle to hold certain medicines for patients |
 | Syringe | Used to give patients certain types of medicines |
 | Pager | Used in emergency situations to alert of anything that may be wrong |
+| Jug | Used for chucking over onto the demon to deter it from chasing you for a few seconds |
+| Die | A 50/50 chance of a positive effect or a negative effect to stop a chance or completely doom you |
 
 
 ***
