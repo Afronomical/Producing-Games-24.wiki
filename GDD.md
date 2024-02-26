@@ -69,7 +69,7 @@ Stretch Goals - identification of demon/patient, extended sim mechanics, keys an
 | Interact | E |  | A/X |
 | Use Item | LMB |  | Y/△ |
 | Flashlight | RMB |  | X/▢ |
-| Hotbar | Mouse Scroll |  | LB/RB / L1/R1 |
+| Hotbar | Mouse Scroll | 1, 2, 3, 4 | LB/RB / L1/R1 |
 | Pager | Q [Hold] |  | LT/L2 [Hold] |
 | Clipboard | F [Hold] |  | RT/R2 [Hold] |
 | Clipboard Page | Mouse Scroll [when clipboard active] |  | D-Pad Left/Right |
