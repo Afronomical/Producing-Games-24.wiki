@@ -24,7 +24,7 @@ During the 90s, religion started losing its grip on the public and many became d
 | Use Item | E |  | Y/△ |
 | Drop Item | G [item in hand] | | A/X [item in hand] |
 | Flashlight | RMB |  | X/▢ |
-| Hotbar | Mouse Scroll |  | LB/RB / L1/R1 |
+| Hotbar | Mouse Scroll | 1, 2, 3, 4 | LB/RB / L1/R1 |
 | Pager | Q [Hold] |  | LT/L2 [Hold] |
 | Clipboard | F [Hold] |  | RT/R2 [Hold] |
 | Clipboard Page | Mouse Scroll [when clipboard active] |  | D-Pad Left/Right |
