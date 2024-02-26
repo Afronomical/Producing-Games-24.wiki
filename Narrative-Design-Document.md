@@ -142,6 +142,22 @@ These forms will often feature bright eyes, possibly multiple eyes. Rarely, they
 
 ***
 
+# Mentor notes
+
+For 6 years you trained under me in the covenant of exorcism and never in my days as a teacher here have seen someone so well connected to the world of demons. I know you will be starting soon working in the special unit of sins soon and as I know you are the youngest to have ever worked there, I prepared some notes for you to remind you of your most important training as well as to keep you prepared for working with real demons. You might’ve been talented in training as I saw first hand but, believe me, exorcising the real thing is more daunting and even more terrifying than you can possibly imagine until you experience it for the first time 
+
+Each demon specialises in focusing on certain fears and this is their biggest weakness. Once possessed, patients will start acting in ways that are subtly influenced by the demon that has possessed them. Being able to notice these differences is the key to being a successful exorcist as it’s the way you can be prepared in exorcising them. Don’t forget this.
+
+Exorcising demons isn’t a one key fits all ordeal. Each demon has a different way for it to be exorcised. For example, they will all require different artefacts of significance that specifically target the fears that the demon preys on to fight back against it. Unfortunately, you must let a patient be possessed so that you can figure out which demon is on the loose. Sometimes sacrifices must be made
+
+As you should’ve been told in preparation for your work, there are many items of importance around the nunnery that you will need to use to exorcise the demons that work from the shadows there. However, I will use this time to remind you of these items as from what I can read they can be broken into 3 sets of items that seem to work on the same type of demons. The first set can be used to restore decay caused by demons and this seems to include the blessed oil. The next set of items are all vain personal belongings like an old pocket watch. The final set of items are all antiques from the age of the moors including an old gold coin. Remember these well.
+
+Now I know I’ve spent most of my time reminding you of the lessons I taught you about demons and exorcisms but it would be poor of me not to remind you about your duties as a nun. Remember you are a sister of the church and your primary goal is to practise the teachings of God and perform your holy duties. Your main one being looking after the patients who reside here. Pay attention to their needs and wants and make sure to look after them so they are healthy and less susceptible to being possessed. God would not want them to die under our watch.
+
+These are all the notes I have for you for now but I trust that you won’t need much of my help, as I said you are the most talented exorcist I have ever taught. Times might be changing in this country and now more than ever we need the power of god to save the people and the growing non-believers. Remember this and don’t you ever forget it. Good luck Sister.
+
+
+***
 
 # Additional Information
 
