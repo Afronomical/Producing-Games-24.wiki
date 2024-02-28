@@ -26,8 +26,6 @@
 	* Patient state = 20% + Sanity%
 
 * Hour 5
-* If patient Has not been in hiding state
-	* Patient state = 50%
 * If patient Has not been in hiding state BUT has been in Hungry or Greed
 	* Patient state = 100%
 * If patient has been in hiding state
@@ -66,8 +64,6 @@
 	* Patient state = 20% + Sanity%
 
 * Hour 5
-* If patient Has not been in Hungry state
-	* Patient state = 50%
 * If patient Has not been in Hungry state BUT has been in Hiding or Greed
 	* Patient state = 100%
 * If patient has been in Hungry state
@@ -108,8 +104,6 @@
 	* Patient state = 20% + Sanity%
 
 * Hour 5
-* If patient Has not been in Greed state
-	* Patient state = 50%
 * If patient Has not been in Greed state BUT has been in Hungry or Hiding
 	* Patient state = 100%
 * If patient has been in Greed state
