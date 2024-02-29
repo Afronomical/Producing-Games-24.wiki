@@ -2,6 +2,8 @@
 
 ## For each player task effected by the demon, I want a place or a few different places for each task to go and fix the issue.
 
+### Once a task is clicked the player controller will switch to a curser and the player can use their mouse or their controller joystick to move the curser and click and hold on pipes/fuse/wire and drag them to where you want them
+
 ![image](https://github.com/Afronomical/Producing-Games-24/assets/124195875/c5e1b1bd-7f6d-4fe6-b89d-db77c951de11)
 
 ### Fuse Broken – Blackout, all of the lights in the map turn off leaving the player with the flashlight.
