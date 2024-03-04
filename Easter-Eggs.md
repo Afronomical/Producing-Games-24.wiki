@@ -3,7 +3,7 @@ This page will contain the planned Easter Eggs to include in the game.
 
 ***
 
-#All of this is placeholder currently!
+# All of this is placeholder currently!
 
 ### Easter Eggs
 * Computer [Konami code](https://static.wikia.nocookie.net/contra/images/4/49/Konami_Code_-_01.jpg/revision/latest?cb=20171125105020) - Activates a hidden game in the computer after inputting the Konami code
