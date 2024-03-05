@@ -41,6 +41,6 @@ This may bring up an issue with having to go to the storage if the flashlight ha
 ### Concepts
 Concepts for the computer UI
 
-![Main Computer UI](https://cdn.discordapp.com/attachments/1199056090160173287/1204957718499041310/Computer_Screen.png?ex=65d69f53&is=65c42a53&hm=b50606b3b6a03897a7e5646a4f7234429cd0f8e6d1f4b72fecab4cf75b3822a5&)
+![Main Computer UI](https://cdn.discordapp.com/attachments/1199056090160173287/1204957718499041310/Computer_Screen.png?ex=65f24ed3&is=65dfd9d3&hm=07168683d742b14db81320d0175a30300b98d2aae1908ec669e09e7e7892528a&)
 
-![Store Computer UI](https://cdn.discordapp.com/attachments/1199056090160173287/1204957718964740106/Computer_Screen_Store.png?ex=65d69f53&is=65c42a53&hm=37ae40f9f45b68072bb9c5e841864f7b2f891708162965b53945f5679d0cca43&)
+![Store Computer UI](https://cdn.discordapp.com/attachments/1199056090160173287/1204957718964740106/Computer_Screen_Store.png?ex=65f24ed3&is=65dfd9d3&hm=c8ff14d47c8a580cc22753112987c4c392ef7beee1dfb5d1ec6b03093b2f34a7&)
