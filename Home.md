@@ -1,7 +1,7 @@
 # Echoes of the Abbey
 
-Welcome to the Producing-Games24 page! 
-Aiming to provide general information about the project. The main source of documentation for developers working on the Producing-Games24 project.
+Welcome to the Echoes of the Abbey page! 
+Aiming to provide general information about the project. The main source of documentation for developers working on the Echoes of the Abbey project.
 
 # Project Synopsis
 
