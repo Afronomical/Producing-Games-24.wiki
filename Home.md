@@ -1,4 +1,4 @@
-# Producing-Games24 (Placeholder Name)
+# Echoes of the Abbey
 
 Welcome to the Producing-Games24 page! 
 Aiming to provide general information about the project. The main source of documentation for developers working on the Producing-Games24 project.
